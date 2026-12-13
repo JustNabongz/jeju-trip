@@ -66,7 +66,7 @@
    "company": "Sixt",
    "model": "Automatic estate or SUV",
    "fuel": "full to full",
-   "pickDate": "2026-12-26",
+   "pickDate": "2026-12-27",
    "pickTime": "08:50",
    "retDate": "2026-12-29",
    "retTime": "17:00",
@@ -96,13 +96,13 @@
    "lng": 2.1675,
    "address": "Carrer de Pau Claris, 122, 08009 Barcelona",
    "status": "Booked",
-   "price": 407,
+   "price": 456,
    "web": "https://www.marriott.com/en-us/hotels/bcndm-renaissance-barcelona-hotel/overview/",
    "id": "h1",
-   "checkIn": "2026-12-24",
-   "checkOut": "2026-12-26",
-   "priceNote": "Booked. €407 a night was the public rate on 23 Oct; send me what you paid and I'll correct the budget. Plus Barcelona's tourist tax: the hotel is officially 5-star, so it's €12 per adult per night (€72 for the two nights), paid at the hotel.",
-   "note": "In the Eixample, a block from Passeig de Gràcia: Casa Batlló is 5 minutes' walk, La Terraza del Claris 4 and Passeig de Gràcia metro 5–7. Breakfast is a buffet at CRU (about €28; from 07:00 at weekends, 06:30 on weekdays). Check-in is normally 15:00, but the booking starts on the night of 24 Dec, so the room is yours when you arrive at about 08:20 on the 25th. Tell the hotel you land that morning (email text in Trip info): Marriott can release an unclaimed room at about 06:00 the next day. Phone +34 932 723 810.",
+   "checkIn": "2026-12-25",
+   "checkOut": "2026-12-27",
+   "priceNote": "Booked: €912 for the nights of 25 and 26 Dec. Plus Barcelona's tourist tax: the hotel is 5-star, so €12 per adult per night (€72 for the two nights), paid at the hotel.",
+   "note": "In the Eixample, a block from Passeig de Gràcia: Casa Batlló is 5 minutes' walk, La Terraza del Claris 4 and Passeig de Gràcia metro 5–7. Check-in is from 15:00, so on Christmas morning leave the cases at reception and ask whether a room is free early. Breakfast is a buffet at CRU (about €28; from 07:00 at weekends, 06:30 on weekdays). Phone +34 932 723 810.",
    "phone": "+34 932 723 810"
   },
   {
@@ -111,15 +111,15 @@
    "brand": "Westin, Marriott Bonvoy",
    "city": "vlc",
    "area": "Pla del Real, by the Turia gardens",
-   "checkIn": "2026-12-26",
-   "checkOut": "2026-12-27",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-28",
    "lat": 39.4729,
    "lng": -0.3608,
    "address": "Carrer d'Amadeu de Savoia, 16, 46010 València",
    "status": "Booked",
-   "price": 342,
+   "price": 345,
    "web": "https://www.marriott.com/en-us/hotels/vlcwi-the-westin-valencia/overview/",
-   "priceNote": "Booked. €342 a night was the public rate on 23 Oct; send me what you paid and I'll correct the budget. Valencia has no tourist tax.",
+   "priceNote": "Booked: €345 for the night of Sun 27 Dec. Valencia has no tourist tax.",
    "parking": "Underground garage, €23 a day; 2.20 m height limit (mind a roof box); no booking needed",
    "note": "A 1920s building with a garden courtyard, by the Turia gardens and about 20 minutes' walk from the old town (taxis €6–10). Breakfast at Rosmarino is €28 per adult, from 07:00 at weekends. Check-in from 15:00. Phone +34 963 625 900.",
    "phone": "+34 963 625 900"
@@ -135,13 +135,13 @@
    "lat": 37.1744,
    "lng": -3.6015,
    "address": "Calle Párraga, 25, 18002 Granada",
-   "status": "Booked",
+   "status": "Booked · dates to sort out",
    "price": 315,
    "phone": "+34 958 614 807",
    "web": "https://sercotelhoteles.com/en/hotel-granada-suites",
-   "priceNote": "Booked: SGD 900 for both nights, about €630 (€315 a night) at the late-October rate of €0.70 per Singapore dollar. Charged on 23 Dec; free cancellation until 23:59 on 24 Dec, then non-refundable.",
+   "priceNote": "Being replanned: this booking (27–29 Dec) overlaps the Westin on the night of 27 Dec. Booked: SGD 900 for both nights, about €630 (€315 a night) at the late-October rate of €0.70 per Singapore dollar. Charged on 23 Dec; free cancellation until 23:59 on 24 Dec, then non-refundable.",
    "parking": "Own small car park, about €22 a day, limited spaces and a height limit; ask the hotel to hold one",
-   "note": "An aparthotel in the centre, just off Calle Recogidas by Puerta Real: Café Fútbol is about 6 minutes' walk, the Cathedral 8 and Plaza Nueva 10. Your studio (40 m²) has two single beds, a sofa bed and a kitchenette. The streets around it are camera-controlled: hotel guests may drive in, but only once the hotel has registered your plate with the city, so send it on 26 Dec. Check-in 15:00–22:00."
+   "note": "An aparthotel in the centre, just off Calle Recogidas by Puerta Real: Café Fútbol is about 6 minutes' walk, the Cathedral 8 and Plaza Nueva 10. Your studio (40 m²) has two single beds, a sofa bed and a kitchenette. The streets around it are camera-controlled: hotel guests may drive in, but only once the hotel has registered your plate with the city, so send it once you have the car. Check-in 15:00–22:00."
   },
   {
    "id": "h4",
@@ -536,6 +536,21 @@
    {
     "day": "d2",
     "date": "2026-12-26",
+    "area": "Barcelona",
+    "lat": 41.3874,
+    "lng": 2.1686,
+    "am": "Typical for late December",
+    "cat": "partly",
+    "lo": 6,
+    "hi": 14,
+    "rainDays": 4,
+    "sunrise": "08:15",
+    "sunset": "17:27",
+    "note": ""
+   },
+   {
+    "day": "d3",
+    "date": "2026-12-27",
     "area": "Valencia",
     "lat": 39.4699,
     "lng": -0.3763,
@@ -547,21 +562,6 @@
     "sunrise": "08:20",
     "sunset": "17:43",
     "note": ""
-   },
-   {
-    "day": "d3",
-    "date": "2026-12-27",
-    "area": "Granada",
-    "lat": 37.1773,
-    "lng": -3.5986,
-    "am": "Typical for late December",
-    "cat": "partly",
-    "lo": 2,
-    "hi": 13,
-    "rainDays": 7,
-    "sunrise": "08:27",
-    "sunset": "18:03",
-    "note": "Granada sits at 700 m: mornings are near freezing, with frost on about 12 nights in December. The A-92N climbs to about 1,000 m, so check DGT for ice before you set off."
    },
    {
     "day": "d4",
@@ -657,9 +657,9 @@
  },
  "alerts": [
   {
-   "id": "a1",
-   "title": "Book the Alhambra and the Alcázar now",
-   "text": "Mon 28 Dec is the only day the Alhambra fits (it's closed on 25 Dec and 1 Jan, and there are no winter night visits on Sun or Mon). Buy Alhambra General with a 10:00 Nasrid Palaces slot, and the Real Alcázar + Cuarto Real Alto for Wed 30 Dec at 10:00. Both need each person's passport number and are non-refundable. Links are in Trip info."
+   "id": "a2",
+   "title": "Granada and the days after are being replanned",
+   "text": "You're now in Barcelona until 27 Dec and in Valencia that night, so the Granada booking (27–29 Dec) overlaps and Days 4 to 9 still show the old plan. The Alhambra, Córdoba and Seville days may move too: hold off booking their tickets until the new dates are set."
   }
  ],
  "days": [
@@ -667,7 +667,7 @@
    "id": "d1",
    "title": "Christmas Day in Barcelona",
    "city": "Barcelona",
-   "note": "Land at dawn, settle into the hotel, and see the Sagrada Família while it's open (09:00–14:00 today). Christmas lunch is the main event; the evening is the lights on Passeig de Gràcia and the Gothic Quarter.",
+   "note": "Land at dawn, leave the cases at the hotel, and see the Sagrada Família while it's open (09:00–14:00 today). Christmas lunch is the main event, then check in at 15:00 for a rest; the evening is the lights on Passeig de Gràcia and the Gothic Quarter.",
    "stops": [
     {
      "name": "Land at Barcelona T1 · SQ388",
@@ -685,13 +685,13 @@
      "id": "d1-1"
     },
     {
-     "name": "Check in and freshen up",
+     "name": "Leave the cases at the hotel",
      "time": "08:25",
      "addr": "",
      "type": "stay",
      "mins": 25,
      "cost": 0,
-     "note": "Booked from the night of 24 Dec, so the room is ready. Shower and change; Spain is 7 hours behind Singapore.",
+     "note": "Check-in is from 15:00. Leave the cases at reception and ask whether a room is free early: on Christmas morning one often is, but it isn't guaranteed. Freshen up in the lobby washrooms; Spain is 7 hours behind Singapore.",
      "via": "taxi",
      "lat": 41.3927,
      "lng": 2.1675,
@@ -946,13 +946,13 @@
      "id": "d1-8"
     },
     {
-     "name": "Rest at the hotel",
+     "name": "Check in and rest at the hotel",
      "time": "15:15",
      "addr": "",
      "type": "stay",
      "mins": 85,
      "cost": 0,
-     "note": "Sleep off the flight before the evening. The hotel is a 4-minute walk from the Claris.",
+     "note": "Check-in opens at 15:00: get the keys, shower and sleep off the flight before the evening. The hotel is a 4-minute walk from the Claris.",
      "via": "walk",
      "lat": 41.3927,
      "lng": 2.1675,
@@ -1283,7 +1283,7 @@
    "prep": [
     "In your cabin bags: passports, a warm layer, and the Sagrada Família tickets (10:30) and Christmas lunch booking on your phones",
     "At the T1 taxi rank, ask for a large taxi (monovolumen) for the three cases",
-    "The Renaissance is booked from the night of 24 Dec, so the room is yours when you arrive; make sure the hotel knows you land on the 25th"
+    "Check-in is at 15:00: keep a change of clothes and toiletries in your cabin bags, and leave the cases at reception in the morning"
    ],
    "planB": [
     {
@@ -1334,9 +1334,107 @@
   },
   {
    "id": "d2",
+   "title": "A free day in Barcelona",
+   "city": "Barcelona",
+   "note": "Sant Esteve, a second holiday in Catalonia: shops are shut, but most sights and many restaurants open. A slow start after the long trip, with the day itself still to plan.",
+   "cal": {
+    "label": "Sant Esteve · public holiday in Catalonia",
+    "text": "Shops are shut and many restaurants serve a set holiday lunch (canelons are the dish of the day), so book meals."
+   },
+   "prep": [
+    "Book any timed tickets (Park Güell, Casa Batlló or La Pedrera inside) a few days ahead",
+    "Tonight, pack for the road: tomorrow is an early start for the car at T1"
+   ],
+   "stops": [
+    {
+     "id": "d2-1",
+     "name": "Breakfast at the hotel",
+     "time": "08:30",
+     "addr": "",
+     "type": "food",
+     "mins": 60,
+     "cost": 28,
+     "note": "A slow start: the CRU buffet runs until 11:00 at weekends.",
+     "lat": 41.3927,
+     "lng": 2.1675,
+     "area": "Renaissance Barcelona Hotel"
+    },
+    {
+     "id": "d2-2",
+     "name": "Toilet time",
+     "time": "09:30",
+     "addr": "",
+     "type": "stay",
+     "mins": 30,
+     "cost": 0,
+     "note": "",
+     "lat": 41.3927,
+     "lng": 2.1675,
+     "area": "Renaissance Barcelona Hotel"
+    },
+    {
+     "id": "d2-3",
+     "name": "The day: to plan",
+     "time": "10:30",
+     "addr": "",
+     "type": "sight",
+     "mins": 0,
+     "cost": 0,
+     "note": "Ideas that suit the day: Park Güell (timed slots), the inside of Casa Batlló or La Pedrera (seen from outside yesterday), El Born and the Picasso Museum, a seafront walk at Barceloneta, the cable car up Montjuïc, and the Christmas fair on the harbour (open daily 11:00–23:00). Opening hours for 26 Dec still to check."
+    }
+   ],
+   "planB": [
+    {
+     "id": "b1",
+     "name": "Casa Batlló",
+     "addr": "Passeig de Gràcia 43, 08007",
+     "kind": "rain",
+     "note": "Indoor; check the online calendar",
+     "hours": "25 Dec and 1 Jan unconfirmed",
+     "lat": 41.3916,
+     "lng": 2.1647,
+     "type": "sight"
+    },
+    {
+     "id": "b2",
+     "name": "La Pedrera",
+     "addr": "Passeig de Gràcia 92, 08008",
+     "kind": "rain",
+     "note": "Indoor apartment and attic; the rooftop closes in rain (date change allowed then)",
+     "hours": "25 Dec closed; 1 Jan 11:00-20:30",
+     "lat": 41.3953,
+     "lng": 2.1616,
+     "type": "sight"
+    },
+    {
+     "id": "b3",
+     "name": "Santa Maria del Mar and the Cathedral",
+     "addr": "Plaça de Santa Maria 1",
+     "kind": "rain",
+     "note": "Free or cheap, short, central",
+     "hours": "25 Dec worship hours; 1 Jan Cathedral tourist visit probably 14:00-17:00",
+     "lat": 41.3835,
+     "lng": 2.1818,
+     "type": "sight"
+    },
+    {
+     "id": "b4",
+     "name": "Palau de la Música concerts",
+     "addr": "Carrer Palau de la Música 4-6, 08003",
+     "kind": "rain",
+     "note": "Seated indoor evening plan",
+     "hours": "25 Dec 19:00 Nutcracker; 1 Jan 21:00 New Year's Concert",
+     "lat": 41.3876,
+     "lng": 2.1752,
+     "type": "sight"
+    }
+   ]
+  },
+  {
+   "id": "d3",
    "title": "Coast road to Valencia",
    "city": "Barcelona → Valencia",
-   "note": "An early start for the coast road: about 4 hours of driving with coffee in Peñíscola, a booked paella lunch at the Malvarrosa, then Valencia's old town at sunset and the City of Arts and Sciences lit up.",
+   "note": "An early start for the coast road: about 4 hours of driving with coffee in Peñíscola, a booked paella lunch on the Malvarrosa beach, then Valencia's old town at sunset and the City of Arts and Sciences lit up.",
    "stops": [
     {
      "name": "Breakfast at the hotel",
@@ -1345,11 +1443,11 @@
      "type": "food",
      "mins": 55,
      "cost": 28,
-     "note": "26 Dec (Sant Esteve) is another holiday in Barcelona, so the hotel buffet is the easy choice. An early start keeps the paella lunch in Valencia on time.",
+     "note": "Sunday: the CRU buffet opens at 07:00. An early start keeps the paella lunch in Valencia on time.",
      "lat": 41.3927,
      "lng": 2.1675,
      "area": "Renaissance Barcelona Hotel",
-     "id": "d2-1"
+     "id": "d3-1"
     },
     {
      "name": "Toilet time and check out",
@@ -1358,11 +1456,11 @@
      "type": "stay",
      "mins": 30,
      "cost": 0,
-     "note": "Taxi to T1 at 08:25 (large taxi for the cases): about 25 minutes and €37–42 (holiday rate). Ask to be dropped at arrivals and follow the 'Car rental' signs.",
+     "note": "Taxi to T1 at 08:25 (large taxi for the cases): about 25 minutes and €37–42 (Sunday rate). Ask to be dropped at arrivals and follow the 'Car rental' signs.",
      "lat": 41.3927,
      "lng": 2.1675,
      "area": "Renaissance Barcelona Hotel",
-     "id": "d2-2"
+     "id": "d3-2"
     },
     {
      "name": "Pick up the rental car at T1",
@@ -1371,13 +1469,13 @@
      "type": "move",
      "mins": 50,
      "cost": 0,
-     "note": "The Sixt desk is in the T1 arrivals hall (open 24 hours, so the holiday doesn't matter); the cars are in the car park building opposite. Allow 40–60 minutes on a holiday morning: one of you queues while the others mind the bags. Each driver shows the physical licence card, the International Driving Permit and a passport; the main driver pays the deposit by credit card. Decline extras you don't need. Before you leave, check it's an automatic, the cases fit, the V-16 beacon and a reflective vest are in the car, the tank is full and whether there's a Via-T toll tag; save the 24-hour assistance number. Video the car all round.",
+     "note": "The Sixt desk is in the T1 arrivals hall (open 24 hours, Sundays included); the cars are in the car park building opposite. Allow 40–60 minutes on a busy holiday-week morning: one of you queues while the others mind the bags. Each driver shows the physical licence card, the International Driving Permit and a passport; the main driver pays the deposit by credit card. Decline extras you don't need. Before you leave, check it's an automatic, the cases fit, the V-16 beacon and a reflective vest are in the car, the tank is full and whether there's a Via-T toll tag; save the 24-hour assistance number. Video the car all round.",
      "mode": "car",
      "info": true,
      "lat": 41.2885,
      "lng": 2.0714,
      "via": "taxi",
-     "id": "d2-3"
+     "id": "d3-3"
     },
     {
      "name": "Comfort stop: Àrea del Baix Ebre",
@@ -1391,7 +1489,7 @@
      "lat": 40.7644,
      "lng": 0.6278,
      "hours": "Open 24 hours",
-     "id": "d2-4"
+     "id": "d3-4"
     },
     {
      "slot": "d2_coffee_am",
@@ -1440,7 +1538,7 @@
      ],
      "choice": 0,
      "via": "drive",
-     "id": "d2-5"
+     "id": "d3-5"
     },
     {
      "slot": "d2_lunch",
@@ -1448,28 +1546,10 @@
      "time": "14:45",
      "mins": 75,
      "type": "food",
-     "note": "Paella is a lunch dish and kitchens close about 16:00, so book a 14:45 table and order the paella when you book (at least 24 hours ahead): it takes 25–45 minutes and comes by the pan, for two or more. Casa Carmela has a €50-a-head minimum and is on the way in from the north, so you can drive straight there.",
+     "note": "Paella is a lunch dish and kitchens close about 16:00, so book a 14:45 table and order the paella when you book: it takes 25–45 minutes and comes by the pan. Casa Carmela is closed on Sundays, so La Pepica, on the same beach since 1898 and open weekend lunchtimes in winter, comes first; you can drive straight there from the motorway.",
      "options": [
       {
        "id": "o1",
-       "name": "Casa Carmela",
-       "addr": "Carrer d'Isabel de Villena, 155, 46011 València",
-       "lat": 39.4823,
-       "lng": -0.3258,
-       "area": "Malvarrosa beach",
-       "dish": "Paella valenciana (chicken and rabbit) cooked over orange-wood fire (leña de naranjo); about twenty rice dishes; the valenciana is made to order in limited numbers each day",
-       "price": "€€€ €35-50 per person; paella valenciana for two about €50",
-       "hours": "Lunch 13:00-16:00 (Mon-Sat); 26 Dec 2026 is not a closure day",
-       "onDate": "open (checked 24 Oct): The restaurant's 'Calendario anual de cierres 2026' PDF (file dated 13 Oct 2026) marks December closures on 6, 8, 20 and 25 Dec and 28-31 Dec. Sat 26 Dec is not marked.",
-       "booking": "Book now: +34 963 710 073 / +34 696 017 989, reservas@casa-carmela.com or online (valid only once confirmed). Ask for 14:45 and pre-order the wood-fired paella valenciana for 3 so it is ready; paellas are by the pan for at least 2.",
-       "web": "https://www.casa-carmela.com",
-       "phone": "+34 963 710 073",
-       "why": "The most-recommended wood-fire paella in the city, family-run since 1922, and on the way in from the north.",
-       "tip": "",
-       "cost": 42
-      },
-      {
-       "id": "o2",
        "name": "La Pepica",
        "addr": "Avinguda de Neptú, 6, 46011 València",
        "lat": 39.4634,
@@ -1477,8 +1557,8 @@
        "area": "Las Arenas / Malvarrosa beach",
        "dish": "Paella valenciana and seafood rices on the beachfront",
        "price": "€€€",
-       "hours": "Sat 12:30-16:00 (official); winter: weekends only",
-       "onDate": "likely open (checked 24 Oct): The official site gives Sat-Sun lunch 12:30-16:00. VisitValencia's accessibility page says it closes on weekdays in Nov-Jan and opens only at weekends, and 26 Dec is a Saturday.",
+       "hours": "Sat–Sun lunch 12:30–16:00 in winter (official)",
+       "onDate": "likely open (checked 24 Oct): its own site gives weekend lunch 12:30–16:00; Sunday 27 Dec isn't named, so book",
        "booking": "Book by phone +34 963 710 366 or the online form. Wood fire not mentioned.",
        "web": "https://www.lapepica.com",
        "phone": "+34 963 710 366",
@@ -1487,7 +1567,7 @@
        "cost": 25
       },
       {
-       "id": "o3",
+       "id": "o2",
        "name": "Casa Roberto",
        "addr": "Carrer del Mestre Gozalbo, 19, 46005 València",
        "lat": 39.4649,
@@ -1495,8 +1575,8 @@
        "area": "L'Eixample (Pla del Remei), about 10 min by taxi from the old town",
        "dish": "Paella valenciana with rabbit, chicken and snails; arroz a banda",
        "price": "€€",
-       "hours": "Tue-Sat 13:15-16:00 (aggregator listings)",
-       "onDate": "likely open (checked 24 Oct): The official site gives only booking hours (phone 10:00-13:30). Third-party listings give Tue-Sat lunch 13:15-16:00, closed Monday.",
+       "hours": "Sun lunch 13:15–16:00; closed Monday (listings)",
+       "onDate": "likely open: listings give Sunday lunch 13:15–16:00; book",
        "booking": "Phone only: +34 963 951 361 or +34 963 951 528, calls 10:00-13:30. Order the paella at least 48 h ahead; small dining room. Wood fire not stated.",
        "web": "https://www.casaroberto.es",
        "phone": "+34 963 951 361",
@@ -1505,25 +1585,7 @@
        "cost": 25
       },
       {
-       "id": "o4",
-       "name": "Restaurante Navarro",
-       "addr": "Carrer de l'Arquebisbe Mayoral, 5, 46002 València",
-       "lat": 39.4693,
-       "lng": -0.378,
-       "area": "Ciutat Vella, by Plaza del Ayuntamiento (pedestrian street)",
-       "dish": "Paella valenciana (chicken and rabbit) and other rice dishes",
-       "price": "€€",
-       "hours": "Kitchen Mon-Sat 13:00-16:00",
-       "onDate": "likely open (checked 24 Oct): The official site says 'Cocina abierta de lunes a sábado de 13:00 a 16:00 horas', closed Sundays. Its only holiday notice is for 12 Oct.",
-       "booking": "Book online ('Reservar mesa') or +34 963 529 623; order the paella 24 h ahead. Wood fire not stated.",
-       "web": "https://www.restaurantenavarro.com",
-       "phone": "+34 963 529 623",
-       "why": "Simplest logistics: park and check in first, walk to lunch, and still reach the cathedral before its 16:30 last entry.",
-       "tip": "",
-       "cost": 25
-      },
-      {
-       "id": "o5",
+       "id": "o3",
        "name": "Arrocería Maribel",
        "addr": "Carrer de Francisco Monleón, 5, 46012 El Palmar, València",
        "lat": 39.3106,
@@ -1532,7 +1594,7 @@
        "dish": "Paella valenciana, all i pebre (eel stew), arroz del senyoret; canal-side in the rice fields",
        "price": "€€ paella valenciana about €18 per person (blog figure); set me",
        "hours": "Service 12:45-16:15 (closed Wednesday except holidays)",
-       "onDate": "likely open (checked 24 Oct): The official site gives lunch only, 12:45-16:15, closed Wednesdays except holidays, with no Christmas notice. Saturday is covered. It is in El Palmar, 20-25 min by car south of the centre.",
+       "onDate": "likely open: lunch 12:45–16:15, closed only on Wednesdays (official); it's at El Palmar, 20 minutes south of the city",
        "booking": "Book ahead by phone or through the Michelin Guide page; ask for 15:00 and pre-order the paella",
        "web": "https://www.arroceriamaribel.com",
        "phone": "+34 961 620 060",
@@ -1543,7 +1605,7 @@
      ],
      "choice": 0,
      "via": "drive",
-     "id": "d2-6"
+     "id": "d3-6"
     },
     {
      "name": "Park and check in",
@@ -1557,7 +1619,7 @@
      "lat": 39.4729,
      "lng": -0.3608,
      "area": "The Westin Valencia",
-     "id": "d2-7"
+     "id": "d3-7"
     },
     {
      "name": "Miguelete tower at sunset",
@@ -1567,10 +1629,10 @@
      "cost": 3,
      "hours": "Open 10:00-18:45",
      "web": "https://catedraldevalencia.es/el-miguelete/",
-     "note": "207 steps up the cathedral's bell tower for the sunset at 17:43 over the old town's domes; open 10:00–18:45, last entry 18:15, and 26 Dec is a normal Saturday in Valencia. Pay at the door (€3). Below it, Plaza de la Reina has a Christmas craft fair (16:30–21:00 last year), and the Tapinería Christmas market is two minutes away (weekends until 20:30). If stairs don't appeal, the Lonja de la Seda nearby is open until 19:00 (€2).",
+     "note": "207 steps up the cathedral's bell tower for the sunset at 17:43 over the old town's domes; open 10:00–18:45, last entry 18:15, every day. Pay at the door (€3). Below it, Plaza de la Reina has a Christmas craft fair (16:30–21:00 last year), and the Tapinería Christmas market is two minutes away (weekends until 20:30). If stairs don't appeal, the Lonja de la Seda nearby is open until 19:00 (€2).",
      "time": "17:05",
      "via": "taxi",
-     "id": "d2-8",
+     "id": "d3-8",
      "lat": 39.4755,
      "lng": -0.3753
     },
@@ -1638,24 +1700,6 @@
       },
       {
        "id": "o4",
-       "name": "Chocolatería Valor (Plaza de la Reina)",
-       "addr": "Plaça de la Reina, 20, 46003 València",
-       "lat": 39.4745,
-       "lng": -0.3755,
-       "area": "Ciutat Vella, facing the cathedral",
-       "dish": "Chocolate a la taza with churros, granizados; cathedral views from the terrace (no buñuelos)",
-       "price": "€ €5-9",
-       "hours": "Mon-Sat 09:00-21:00 (Nov 2025 article)",
-       "onDate": "likely open (checked 24 Oct): Valor's official shop finder still lists 'Chocolatería Valor Reina-Valencia', Plaza de la Reina 20, but gives no hours. A Nov 2025 article gives Mon-Sat 09:00-21:00.",
-       "booking": "walk-in",
-       "web": "https://www.valor.es",
-       "phone": "+34 963 152 198",
-       "why": "Reliable chocolate con churros right by the cathedral if the horchaterías are full.",
-       "tip": "",
-       "cost": 7
-      },
-      {
-       "id": "o5",
        "name": "Bertal (Plaza de la Reina)",
        "addr": "Plaça de la Reina, 12, 46003 València",
        "lat": 39.4748,
@@ -1663,7 +1707,7 @@
        "area": "Ciutat Vella",
        "dish": "Horchata, pastries (bollería) and hot chocolate (no churros)",
        "price": "€ €4-8",
-       "hours": "Sat 09:00-21:00 (VisitValencia) or 07:45-02:00 (2025 article)",
+       "hours": "Sun 07:45–22:00 (2025 article)",
        "onDate": "likely open (checked 24 Oct): The two sources disagree on closing time, but both cover 17:55-18:35.",
        "booking": "walk-in",
        "web": "",
@@ -1674,7 +1718,7 @@
       }
      ],
      "choice": 0,
-     "id": "d2-9"
+     "id": "d3-9"
     },
     {
      "name": "City of Arts and Sciences, lit up",
@@ -1687,7 +1731,7 @@
      "note": "Calatrava's white buildings and pools are free to walk around and look best floodlit after dark, about 10 minutes by taxi from the old town. Last year a Christmas market ran here daily 11:00–23:00, with the lights on from 18:00; the 2026 programme is due in November. Then a short taxi to Ruzafa for dinner.",
      "time": "18:50",
      "via": "taxi",
-     "id": "d2-10",
+     "id": "d3-10",
      "lat": 39.4562,
      "lng": -0.3535
     },
@@ -1697,7 +1741,7 @@
      "time": "20:30",
      "mins": 60,
      "type": "food",
-     "note": "Saturday night: book ahead. Ruzafa is Valencia's liveliest food street; Tasca Ángel is a tiny standing bar famous for grilled sardines.",
+     "note": "Sunday night: most of Ruzafa's bistros (Vuelve Carolina, Memoria Gustativa, Casa Montaña, Tasca Ángel) are closed, but Canalla is open every day. Book it.",
      "options": [
       {
        "id": "o1",
@@ -1709,90 +1753,18 @@
        "dish": "Ricard Camarena's casual bistro: sharing plates mixing Valencian produce with international touches",
        "price": "€€€",
        "hours": "Dinner 20:00-23:30 daily (VisitValencia); Sat 19:30-23:00 (Michelin)",
-       "onDate": "likely open (checked 24 Oct): The official site gives no hours, and its booking runs through CoverManager. VisitValencia lists daily dinner 20:00-23:30, and Michelin lists Saturday dinner 19:30-23:00.",
+       "onDate": "likely open: dinner daily 20:00–23:30 (VisitValencia); Sunday is a normal service night, but book",
        "booking": "Book ahead by phone +34 963 740 509 or canallabistro.com (not bookable via Michelin)",
        "web": "https://www.canallabistro.com",
        "phone": "+34 963 740 509",
        "why": "Top-chef cooking (Repsol Sol) in a relaxed room, 10 minutes' walk from Plaza del Ayuntamiento.",
        "tip": "",
        "cost": 32
-      },
-      {
-       "id": "o2",
-       "name": "Vuelve Carolina",
-       "addr": "Carrer de Correus, 8, 46002 València",
-       "lat": 39.4697,
-       "lng": -0.3745,
-       "area": "Ciutat Vella / Eixample edge, near Plaza del Ayuntamiento",
-       "dish": "Quique Dacosta's bar-restaurant: shared plates and tapas with a Valencian base",
-       "price": "€€€",
-       "hours": "Fri-Sat 20:30-00:30 (weekend seatings 20:30 and 22:30)",
-       "onDate": "likely open (checked 24 Oct): The official contact page (updated Mar 2026) gives Friday-Saturday dinner 20:30-00:30, with two seatings at 20:30 and 22:30 on weekends and holidays.",
-       "booking": "Not compulsory but recommended at weekends: +34 963 218 686 or vuelvecarolina@vuelvecarolina.com",
-       "web": "https://vuelvecarolina.com",
-       "phone": "+34 963 218 686",
-       "why": "Three-Michelin-star chef's informal place, walking distance from an old-town hotel.",
-       "tip": "",
-       "cost": 32
-      },
-      {
-       "id": "o3",
-       "name": "Memoria Gustativa",
-       "addr": "Carrer del Comte d'Altea, 43, 46005 València",
-       "lat": 39.4672,
-       "lng": -0.3654,
-       "area": "L'Eixample, beside Russafa",
-       "dish": "Taberna-style cooking based on traditional Valencian recipes",
-       "price": "€€",
-       "hours": "Dinner Thu-Sat 20:15-00:00 (kitchen 20:15-21:45)",
-       "onDate": "likely open (checked 24 Oct): The official site (updated May 2026) gives dinners Thursday to Saturday, with the kitchen open 20:15-21:45. There is no holiday notice.",
-       "booking": "Book ahead: +34 963 144 551 or memoriagustativa.com",
-       "web": "https://memoriagustativa.com",
-       "phone": "+34 963 144 551",
-       "why": "Michelin Bib Gourmand 2026, singled out in Michelin's homage to classic bars and taverns.",
-       "tip": "",
-       "cost": 32
-      },
-      {
-       "id": "o4",
-       "name": "Bodega Casa Montaña",
-       "addr": "Carrer de Josep Benlliure, 69, 46011 València",
-       "lat": 39.4656,
-       "lng": -0.3309,
-       "area": "El Cabanyal, about 15 min by taxi from the old town",
-       "dish": "Historic tavern: Valencian tapas, salazones, anchovies, wine from the barrels",
-       "price": "€€",
-       "hours": "Kitchen Sat 19:30-00:00 (VisitValencia) or to 23:30 (Time Out)",
-       "onDate": "likely open (checked 24 Oct): The official site gives no hours, and booking is via CoverManager. Both listings cover a Saturday 20:30 dinner, and no Christmas closure was found.",
-       "booking": "Book ahead online (emilianobodega.com) or +34 963 672 314",
-       "web": "https://www.emilianobodega.com",
-       "phone": "+34 963 672 314",
-       "why": "The city's most loved old bodega; worth the short taxi ride.",
-       "tip": "",
-       "cost": 32
-      },
-      {
-       "id": "o5",
-       "name": "Tasca Ángel",
-       "addr": "Carrer de la Puríssima, 1, 46001 València",
-       "lat": 39.4749,
-       "lng": -0.3777,
-       "area": "Ciutat Vella, by the Lonja and Mercado Central",
-       "dish": "Butterflied, grilled sardines (sardinas) bought that morning at the Mercado Central, with a beer at the bar",
-       "price": "€ €15-25",
-       "hours": "Conflicting: Sat 10:30-15:00 and 19:00-23:00, or lunch only",
-       "onDate": "unconfirmed (checked 24 Oct): Schlouk Map lists a Saturday evening service, while another guide says it opens only at midday. There is no official site.",
-       "booking": "walk-in; tiny, mostly standing",
-       "web": "",
-       "phone": "+34 963 917 835",
-       "why": "A tiny local institution for sardines; best as a pre-dinner stop or a light dinner in the old town.",
-       "tip": "",
-       "cost": 20
       }
      ],
      "choice": 0,
      "via": "taxi",
-     "id": "d2-11"
+     "id": "d3-11"
     },
     {
      "slot": "d2_dessert",
@@ -1829,12 +1801,12 @@
        "area": "Ciutat Vella",
        "dish": "Pastries, horchata, hot chocolate",
        "price": "€ €4-8",
-       "hours": "Conflicting: Sat closes 21:00 (VisitValencia) or 02:00 (2025 article)",
-       "onDate": "unconfirmed (checked 24 Oct): VisitValencia's official listing gives Friday-Saturday 09:00-21:00, which would be closed by 21:40. A March 2025 article gives Saturday 07:45-02:00. Do not rely on it for dessert.",
+       "hours": "Sun until 22:00 (2025 article)",
+       "onDate": "unconfirmed: a 2025 article gives Sunday until 22:00, so it's a tight fit at 21:40",
        "booking": "walk-in",
        "web": "",
        "phone": "",
-       "why": "Late Saturday hours on the cathedral square.",
+       "why": "Late hours on the cathedral square.",
        "tip": "",
        "cost": 6
       },
@@ -1858,7 +1830,7 @@
       }
      ],
      "choice": 0,
-     "id": "d2-12"
+     "id": "d3-12"
     }
    ],
    "drive": {
@@ -1869,7 +1841,7 @@
     "fuel": "The car comes full and goes back full. Today's 365 km uses about 25 litres, so no stop is needed. If you want to top up cheaply, BonÀrea at the CV-141/CV-140 junction into Peñíscola is open 24 hours.",
     "breaks": "Àrea del Baix Ebre, AP-7 km 317, about 1 h 40 in (toilets, café, fuel, 24 h). Earlier: El Mèdol (km 237). Later: Benicarló (km 358), 10 minutes before the exit. On the Valencia leg: La Plana (km 445) or Sagunt (km 479.5).",
     "daylight": "Sunrise 08:16, sunset 17:44 in Valencia. All driving in daylight.",
-    "risks": "26 Dec is Sant Esteve, a Catalan holiday, so leaving Barcelona should be light; if the DGT repeats last year's pattern, though, Saturday 10:00–13:00 is a peak for traffic leaving the big cities. Strong north-west winds are common around the Ebro delta in winter, and there can be early fog on the coast. The Garraf tunnels and the C-31 by the airport are 80 km/h with fixed cameras. Roadworks at AP-7 km 356 (Benicarló) may still be there.",
+    "risks": "Sunday morning, so leaving Barcelona should be light: in past years the DGT's Christmas peaks were Friday evening, Saturday morning and Sunday evening, and this drive is done by mid-afternoon. Strong north-west winds are common around the Ebro delta in winter, and there can be early fog on the coast. The Garraf tunnels and the C-31 by the airport are 80 km/h with fixed cameras. Roadworks at AP-7 km 356 (Benicarló) may still be there.",
     "check": "The evening before: transit.gencat.cat for the Catalan roads, infocar.dgt.es for the AP-7 south of Catalonia, and aemet.es for wind warnings.",
     "sources": "Google Maps with each departure time, ViaMichelin, Rome2rio, OSRM and Valhalla; DGT roadworks feed; fuel prices from Spain's official register. Checked 23 Oct 2026; the DGT publishes its Christmas traffic plan in mid-December."
    },
@@ -1879,7 +1851,7 @@
     "At Sixt, check before you drive off: automatic, the three cases fit under the cover, a V-16 beacon and a reflective vest are in the car, the tank is full. Video the car all round",
     "Once you have the car, email the plate number to the Granada hotel (text in Trip info)",
     "Satnav to the Voramar car park, Peñíscola. Card ready for the C-32 toll (about €11–13.50)",
-    "Casa Carmela 14:45 with paella pre-ordered: call +34 963 710 073 if you'll be late"
+    "La Pepica 14:45 with paella ordered when you book (Casa Carmela is closed on Sundays)"
    ],
    "planB": [
     {
@@ -1888,7 +1860,7 @@
      "addr": "Carrer del Poeta Querol, 2, 46002 València",
      "kind": "rain",
      "note": "Rococo palace interiors; free from 16:00 on Saturday",
-     "hours": "Sat 26 Dec 10:00-14:00 and 16:00-20:00",
+     "hours": "Sunday hours to check; Saturday 10:00-14:00 and 16:00-20:00",
      "lat": 39.4725,
      "lng": -0.3747,
      "type": "sight"
@@ -1899,7 +1871,7 @@
      "addr": "Carrer de la Llotja, 2, 46001 València",
      "kind": "rain",
      "note": "Mostly covered Gothic hall, 40 minutes",
-     "hours": "Sat 26 Dec 10:00-19:00",
+     "hours": "Sunday hours to check; Saturday 10:00-19:00",
      "lat": 39.5344,
      "lng": -0.4362,
      "type": "sight"
@@ -1910,7 +1882,7 @@
      "addr": "Av. del Professor López Piñero, 7, 46013 València",
      "kind": "rain",
      "note": "Large indoor museum next to the CAC night walk",
-     "hours": "Sat 26 Dec usually 10:00-19:00 (unconfirmed)",
+     "hours": "Sunday hours to check; Saturday usually 10:00-19:00 (unconfirmed)",
      "lat": 39.4548,
      "lng": -0.3534,
      "type": "sight"
@@ -1921,7 +1893,7 @@
      "addr": "Carrer de Jorge Juan, 19, 46004 València",
      "kind": "rain",
      "note": "Covered food hall for a drink or dessert",
-     "hours": "Sat 26 Dec building 07:30-03:00",
+     "hours": "Sunday hours to check; Saturday building 07:30-03:00",
      "lat": 39.4689,
      "lng": -0.3681,
      "type": "sight"
@@ -1935,568 +1907,6 @@
      "hours": "2025 weekend pattern 10:00-14:00 and 16:00-19:30 (2026 unconfirmed)",
      "lat": 39.4698,
      "lng": -0.377,
-     "type": "sight"
-    }
-   ]
-  },
-  {
-   "id": "d3",
-   "title": "The long drive to Granada",
-   "city": "Valencia → Granada",
-   "note": "The longest day on the road: about 5 h 50 of driving, split by coffee in Villena, lunch in Lorca, two short comfort stops and coffee in Guadix. You reach Granada around 17:25, just before sunset.",
-   "stops": [
-    {
-     "name": "Breakfast at the hotel",
-     "time": "07:00",
-     "addr": "",
-     "type": "food",
-     "mins": 45,
-     "cost": 28,
-     "note": "The Westin's buffet at Rosmarino opens at 07:00 at weekends (€28); very little else opens before 10:00 on a Sunday. Be at the door when it opens.",
-     "lat": 39.4729,
-     "lng": -0.3608,
-     "area": "The Westin Valencia",
-     "id": "d3-1"
-    },
-    {
-     "name": "Toilet time and check out",
-     "time": "07:45",
-     "addr": "",
-     "type": "stay",
-     "mins": 30,
-     "cost": 0,
-     "note": "Have the car out of the garage by 08:10 and drive off at 08:15, just before sunrise (08:20). Out over the Pont d'Aragó and Avinguda d'Ausiàs March onto the V-31, then the A-7, A-35 and A-33 to Villena, all free autovía. The long day: about 5 h 50 of driving.",
-     "lat": 39.4729,
-     "lng": -0.3608,
-     "area": "The Westin Valencia",
-     "id": "d3-2"
-    },
-    {
-     "slot": "d3_coffee_am",
-     "name": "Morning coffee in Villena",
-     "time": "09:40",
-     "mins": 35,
-     "type": "cafe",
-     "note": "Villena sits just off the A-31 with a castle above the town, 1 h 20 from Valencia. Use the toilets here: the A-33 past Yecla has few service areas. Sunday café hours are mostly unconfirmed, so pick whichever is open.",
-     "options": [
-      {
-       "id": "o1",
-       "name": "O'hara",
-       "addr": "Calle Luciano López Ferrer, 03400 Villena (Alicante)",
-       "lat": 38.6317,
-       "lng": -0.8655,
-       "area": "Villena centre",
-       "dish": "Coffee, toasts (tostadas) and sandwiches",
-       "price": "€ €3-6",
-       "hours": "Sun 08:00-17:00 (OpenStreetMap)",
-       "onDate": "likely open (checked 24 Oct): OpenStreetMap is the only source. It lists Tue-Thu 07:00-15:00 and 18:00-23:00, Fri 07:00-24:00, Sat 08:00-24:00 and Sun 08:00-17:00.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "+34 660 27 03 90",
-       "why": "The one stop on this stretch with listed Sunday-morning hours; Villena adds only ~7 min to the day.",
-       "tip": "",
-       "cost": 4
-      },
-      {
-       "id": "o2",
-       "name": "La Plazzita",
-       "addr": "Plaza Mayor, 03400 Villena (Alicante)",
-       "lat": 38.6303,
-       "lng": -0.862,
-       "area": "Villena old town",
-       "dish": "Coffee on the Plaza Mayor",
-       "price": "€ €3-6",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): The OpenStreetMap entry has no hours, and no other listing was found.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "",
-       "why": "On Villena's main square below the castle.",
-       "tip": "",
-       "cost": 4
-      },
-      {
-       "id": "o3",
-       "name": "Plaza Café",
-       "addr": "Calle San Cayetano, 30510 Yecla (Murcia)",
-       "lat": 38.6126,
-       "lng": -1.1116,
-       "area": "Yecla centre",
-       "dish": "Coffee and breakfast pastries",
-       "price": "€ €3-6",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): OpenStreetMap lists no hours, and nothing else was found.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "",
-       "why": "Central Yecla, 3-5 min off the A-33 and right on the planned route.",
-       "tip": "",
-       "cost": 4
-      },
-      {
-       "id": "o4",
-       "name": "Conca Café",
-       "addr": "Calle Arcipreste Esteban Díaz, 30510 Yecla (Murcia)",
-       "lat": 38.6117,
-       "lng": -1.1106,
-       "area": "Yecla centre",
-       "dish": "Coffee and pastries",
-       "price": "€ €3-6",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): OpenStreetMap lists no hours, and nothing else was found.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "",
-       "why": "Next to the free car park on the same street.",
-       "tip": "",
-       "cost": 4
-      }
-     ],
-     "choice": 0,
-     "via": "drive",
-     "id": "d3-3"
-    },
-    {
-     "name": "Fill up in Villena",
-     "time": "10:15",
-     "addr": "Avenida del V Centenario, 03400 Villena",
-     "type": "move",
-     "mins": 10,
-     "cost": 0,
-     "note": "You must fill up today: the car has done about 485 km since Barcelona and today is about 500 km. JBM and Repsol are on the way out of town towards Yecla (about €1.74 a litre for 95 in October). If both are shut, the Galp on Avenida de Alicante 81 is open 24 hours. Self-service: note the pump number, fill up and pay in the kiosk, or pay first if the pump is locked. Petrol is 'Sin plomo 95', diesel 'Gasóleo A': check the filler flap.",
-     "via": "drive",
-     "lat": 38.6358,
-     "lng": -0.874,
-     "hours": "06:00–22:00 (24 h Galp as back-up)",
-     "id": "d3-4"
-    },
-    {
-     "name": "Comfort stop: Abades Sierra Espuña",
-     "time": "11:50",
-     "addr": "A-7 km 606, 30840 Alhama de Murcia",
-     "type": "move",
-     "mins": 10,
-     "cost": 0,
-     "note": "Ten minutes for toilets and a stretch, 20 minutes before Lorca. Use the southbound ('Sur') side. Repsol fuel, a cafeteria and a Burger King.",
-     "via": "drive",
-     "lat": 37.795,
-     "lng": -1.4287,
-     "hours": "Cafeteria 07:00–01:00, fuel 24 h",
-     "id": "d3-5"
-    },
-    {
-     "name": "Lorca's old town",
-     "time": "12:25",
-     "addr": "Plaza de España, 30800 Lorca",
-     "type": "sight",
-     "mins": 30,
-     "cost": 0,
-     "note": "Park in the San Vicente underground car park (Plaza San Vicente), five minutes' walk away, then stroll round the baroque Plaza de España below the castle before lunch.",
-     "via": "drive",
-     "lat": 37.6766,
-     "lng": -1.6995,
-     "hours": "Square, always open",
-     "id": "d3-6"
-    },
-    {
-     "slot": "d3_lunch",
-     "name": "Sunday lunch in Lorca",
-     "time": "13:05",
-     "mins": 60,
-     "type": "food",
-     "note": "Lorca keeps the drive on schedule; Murcia would get you to Granada after dark. The Parador, in the castle precinct above the square, is the one place sure to be serving on a Sunday in Christmas week, but its lunch may only start at 13:30: call it first (+34 968 406 047). If it can't seat you at 13:00, Casa Cándido in the old town (+34 968 46 69 07) is the next call. The Parador has its own car park, a 5-minute drive up from the square.",
-     "options": [
-      {
-       "id": "o1",
-       "name": "Parador Castillo de Lorca (restaurant)",
-       "addr": "Circunvalación del Castillo s/n, 30800 Lorca (Murcia)",
-       "lat": 37.6778,
-       "lng": -1.7046,
-       "area": "Lorca castle hill",
-       "dish": "Murcian regional cooking in the castle precinct (menu not checked)",
-       "price": "€€€ €35-50",
-       "hours": "Lunch daily (exact times not confirmed; Parador lunches usually start about 13:30); café-bar listed 11:00-23:30 (older third-party source)",
-       "onDate": "likely open (checked 24 Oct): The parador is a year-round hotel. A Tripadvisor review dated 21 Dec 2025 mentions lunch on the arrival day, so it served lunch last December, and reviews through April 2026 show it still…",
-       "booking": "book ahead by phone or paradores.es",
-       "web": "https://www.paradores.es/es/parador-de-lorca",
-       "phone": "",
-       "why": "Views over the Guadalentín valley, its own parking, and a reliable Sunday-lunch kitchen.",
-       "tip": "",
-       "cost": 42
-      },
-      {
-       "id": "o2",
-       "name": "Casa Cándido",
-       "addr": "Calle Santo Domingo, 30818 Lorca (Murcia)",
-       "lat": 37.6783,
-       "lng": -1.6969,
-       "area": "Lorca centre",
-       "dish": "Regional Murcian cooking (OSM cuisine: regional)",
-       "price": "€€ €20-35",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): No hours were found in OpenStreetMap or in listings. One directory says only that it dates from 1934 and occupies a 16th-century building. Sunday lunch in Christmas week is unconfirmed.",
-       "booking": "phone ahead",
-       "web": "",
-       "phone": "+34 968 46 69 07",
-       "why": "Traditional restaurant in the old centre, 3 min from Parking San Vicente.",
-       "tip": "",
-       "cost": 28
-      },
-      {
-       "id": "o3",
-       "name": "La Parrilla de San Vicente",
-       "addr": "Plaza San Vicente, 30818 Lorca (Murcia)",
-       "lat": 37.6765,
-       "lng": -1.6972,
-       "area": "Lorca centre",
-       "dish": "Regional grill (OSM cuisine: regional)",
-       "price": "€€ €20-35",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): There are no hours in OpenStreetMap or any listing found (phone +34 968 47 12 87).",
-       "booking": "phone ahead",
-       "web": "",
-       "phone": "+34 968 47 12 87",
-       "why": "On top of the Parking San Vicente underground car park: no walking with tired legs.",
-       "tip": "",
-       "cost": 28
-      },
-      {
-       "id": "o4",
-       "name": "Mesón de las Cuatro Bellotas",
-       "addr": "Travesía del Convento, 30818 Lorca (Murcia)",
-       "lat": 37.6755,
-       "lng": -1.6967,
-       "area": "Lorca centre",
-       "dish": "Regional mesón cooking (OSM cuisine: regional)",
-       "price": "€€ €20-30",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): There are no hours in OpenStreetMap or any listing found (phone +34 868 92 90 77).",
-       "booking": "phone ahead",
-       "web": "",
-       "phone": "+34 868 92 90 77",
-       "why": "A second traditional option a few minutes' walk from the San Vicente car park.",
-       "tip": "",
-       "cost": 25
-      },
-      {
-       "id": "o5",
-       "name": "Cosa Fina Gastrobar (Murcia alternative)",
-       "addr": "Plaza de la Puxmarina 2, bajo, 30004 Murcia",
-       "lat": 37.9844,
-       "lng": -1.1306,
-       "area": "Murcia old town, 3 min from the cathedral",
-       "dish": "Murcian tapas: marineras and caballitos, chato murciano pork, salazones (cured fish), Murcia vegetables",
-       "price": "€€ €25-35",
-       "hours": "Mon-Sun 13:00-17:00 and 20:00-00:00",
-       "onDate": "likely open (checked 24 Oct): The official site (updated May 2026) says 'De lunes a DOMINGO 13:00-17:00, 20:00-00:00'. No Christmas notice is posted.",
-       "booking": "book online on the website or by phone",
-       "web": "https://www.cosafinagastrobar.com/",
-       "phone": "+34 615 03 58 63",
-       "why": "Only if they choose Murcia over Lorca (this pushes Guadix to ~16:40 and Granada past sunset).",
-       "tip": "",
-       "cost": 30
-      }
-     ],
-     "choice": 0,
-     "via": "walk",
-     "id": "d3-7"
-    },
-    {
-     "name": "Comfort stop: Venta del Peral",
-     "time": "15:15",
-     "addr": "A-92N km 354, 18850 Cúllar",
-     "type": "move",
-     "mins": 10,
-     "cost": 0,
-     "note": "Ten minutes for toilets about an hour after Lorca, on the westbound side of the A-92N: a roadside restaurant and fuel. Shell Cúllar (km 377) is 20 minutes earlier if you need it sooner.",
-     "via": "drive",
-     "lat": 37.5535,
-     "lng": -2.6142,
-     "hours": "Fuel 24 h; restaurant hours not published",
-     "id": "d3-8"
-    },
-    {
-     "slot": "d3_coffee_pm",
-     "name": "Afternoon coffee in Guadix",
-     "time": "16:05",
-     "mins": 20,
-     "type": "cafe",
-     "note": "Guadix has thousands of cave houses dug into the hills; the viewpoints over the cave quarter are near the centre. Park on Avenida Medina Olmos. Leave by 16:25 so you cross the Puerto de la Mora (1,390 m) in daylight.",
-     "options": [
-      {
-       "id": "o1",
-       "name": "Cafetería-Pastelería Sierra",
-       "addr": "Avenida Medina Olmos 59, 18500 Guadix (Granada)",
-       "lat": 37.2973,
-       "lng": -3.1283,
-       "area": "Guadix centre (south side)",
-       "dish": "Coffee with their own pastries and cakes (bollería, tartas, hojaldre) and churros",
-       "price": "€ €3-7",
-       "hours": "Every day 07:00-22:00",
-       "onDate": "open (checked 24 Oct): The bakery's official contact page (updated 27 Jul 2026) says 'Horario: Todos los días de 7:00-22:00' for the Guadix shop at Avda. Medina Olmos 59. 27 Dec is an ordinary Sunday.",
-       "booking": "walk-in",
-       "web": "https://www.panaderiasierra.com/",
-       "phone": "+34 958 66 44 58",
-       "why": "A proper bakery-café for dessert-lovers, on the main avenue with easy parking.",
-       "tip": "",
-       "cost": 5
-      },
-      {
-       "id": "o2",
-       "name": "Versalles",
-       "addr": "Calle Puerta de San Torcuato, 18500 Guadix (Granada)",
-       "lat": 37.3021,
-       "lng": -3.1343,
-       "area": "Next to the cathedral",
-       "dish": "Coffee by the cathedral",
-       "price": "€ €3-6",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): OpenStreetMap lists no hours, and nothing else was found.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "",
-       "why": "Closest café to the cathedral (open Sundays 15:00-18:00).",
-       "tip": "",
-       "cost": 4
-      },
-      {
-       "id": "o3",
-       "name": "Restaurante El Ventorrillo",
-       "addr": "Avenida Buenos Aires 55, 18500 Guadix (Granada)",
-       "lat": 37.3075,
-       "lng": -3.1318,
-       "area": "Guadix, Avenida Buenos Aires",
-       "dish": "Café-restaurant: coffee and cakes or a snack",
-       "price": "€ €3-8",
-       "hours": "Daily 07:30-00:00 (OpenStreetMap, per earlier research)",
-       "onDate": "likely open (checked 24 Oct): The daily hours come from OpenStreetMap only. A Nominatim lookup on 24 Oct placed an 'El Ventorrillo' about 5 km south of the town, which conflicts with the Avenida Buenos Aires 55 address,…",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "+34 958 66 35 82",
-       "why": "Long daily hours on the main avenue, on the way back to the A-92.",
-       "tip": "",
-       "cost": 6
-      },
-      {
-       "id": "o4",
-       "name": "Nabat",
-       "addr": "Avenida Buenos Aires, 18500 Guadix (Granada)",
-       "lat": 37.3043,
-       "lng": -3.1343,
-       "area": "Guadix, Avenida Buenos Aires",
-       "dish": "Coffee shop",
-       "price": "€ €3-6",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): OpenStreetMap lists no hours, and nothing else was found.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "",
-       "why": "Coffee shop near the free car park on Calle Adolfo Suárez.",
-       "tip": "",
-       "cost": 4
-      }
-     ],
-     "choice": 0,
-     "via": "drive",
-     "id": "d3-9"
-    },
-    {
-     "name": "Park and check in",
-     "time": "17:25",
-     "addr": "",
-     "type": "stay",
-     "mins": 20,
-     "cost": 0,
-     "note": "The Sercotel is just off Calle Recogidas by Puerta Real. The streets around it are behind number-plate cameras, and the satnav will happily take you through them: as a hotel guest you may drive in, but only once the hotel has registered your plate with the city, so send it on 26 Dec and ask for its exact route in from the GR-30. Granada's Christmas traffic plan can also close the Acera del Darro, next to the hotel, from 17:00 to 21:00; the hotel will know the way round. Its own car park is small (about €22 a day, with a height limit); if it's full, ask reception for the nearest public one. Just drop the bags and go: sunset is at 18:03.",
-     "via": "drive",
-     "lat": 37.1744,
-     "lng": -3.6015,
-     "area": "Sercotel Granada Suites",
-     "id": "d3-10"
-    },
-    {
-     "name": "Sunset at Mirador de San Nicolás",
-     "addr": "Plaza Mirador de San Nicolás, Albaicín, 18010 Granada",
-     "type": "sight",
-     "mins": 40,
-     "cost": 0,
-     "hours": "Open-air, always open",
-     "web": "https://ticketsgranadacristiana.com/es/monumentos/iglesia-de-san-nicolas-torre/",
-     "note": "The classic view of the Alhambra against the Sierra Nevada. Sunset is about 18:03, and the Alhambra's floodlights come on as the sky darkens, so arriving right at sunset still works. It's crowded and a known pickpocket spot, so keep phones and bags in front. Taxi or the C31/C32 minibus up; if you arrive late, the floodlit Alhambra after dark is just as good.",
-     "time": "17:55",
-     "via": "taxi",
-     "id": "d3-11",
-     "lat": 37.1811,
-     "lng": -3.5926
-    },
-    {
-     "name": "Walk down the Albaicín to Paseo de los Tristes",
-     "time": "18:45",
-     "addr": "Paseo del Padre Manjón, 18010 Granada",
-     "type": "view",
-     "mins": 45,
-     "cost": 0,
-     "note": "Downhill through the white lanes to the river Darro, with the Alhambra's walls lit up above you. Grippy shoes: the cobbles are steep and polished.",
-     "hours": "Streets, always open",
-     "via": "walk",
-     "id": "d3-12",
-     "lat": 37.1788,
-     "lng": -3.5917
-    },
-    {
-     "slot": "d3_dinner",
-     "name": "Tapas dinner",
-     "time": "20:15",
-     "mins": 60,
-     "type": "food",
-     "note": "In Granada every drink comes with a free tapa, so order one round at a time. Many bars close on Sundays or Mondays; these are open on Sunday night.",
-     "options": [
-      {
-       "id": "o1",
-       "name": "Bodegas Castañeda",
-       "addr": "Calle Almireceros 1-3, 18010 Granada",
-       "lat": 37.1768,
-       "lng": -3.597,
-       "area": "Centro (by Plaza Nueva)",
-       "dish": "Old-style bodega: cured meats and cheese boards, montaditos, vermouth and wine from the barrel; free tapa with drinks",
-       "price": "€€ €15-25",
-       "hours": "Sun about 12:00-00:30 (third-party listings)",
-       "onDate": "likely open (checked 24 Oct): No official site. Several listings (Tablejourney, checked Jun 2026; En Primeur Club; Pearl) give daily 11:30/12:00-00:30 with no weekly closing day; no holiday closure found.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "+34 958 21 54 64",
-       "why": "A classic, atmospheric bodega one minute from Plaza Nueva with all-day kitchen hours.",
-       "tip": "",
-       "cost": 20
-      },
-      {
-       "id": "o2",
-       "name": "Los Diamantes (Plaza Nueva)",
-       "addr": "Plaza Nueva 13, 18009 Granada",
-       "lat": 37.1765,
-       "lng": -3.5959,
-       "area": "Plaza Nueva",
-       "dish": "Fried fish and seafood: pescaíto frito, calamares, gambas, berenjenas fritas; a free tapa comes with each drink",
-       "price": "€€ €15-25",
-       "hours": "Sun 12:00-23:30 (official, every day)",
-       "onDate": "likely open (checked 24 Oct): Official Los Diamantes locations page: Plaza Nueva open every day 12:00-23:30, no reservations; no holiday notice on the page. Same date in 2025 not verifiable.",
-       "booking": "walk-in (no reservations)",
-       "web": "https://losdiamantes.es/",
-       "phone": "",
-       "why": "Granada's best-known fried-fish bar since 1942, with continuous hours and a covered terrace on Plaza Nueva.",
-       "tip": "",
-       "cost": 20
-      },
-      {
-       "id": "o3",
-       "name": "Bar La Hermosa",
-       "addr": "Carrera del Darro 51, 18010 Granada",
-       "lat": 37.1787,
-       "lng": -3.5917,
-       "area": "Paseo de los Tristes",
-       "dish": "Granada-style drinks with a free tapa; small plates to share",
-       "price": "€€ €15-25",
-       "hours": "Sun 12:00-16:00 and 20:00-00:00 (closed Mondays)",
-       "onDate": "likely open (checked 24 Oct): granadadirect (updated 25 Aug 2026): Wed-Sun 12:00-16:00 and 20:00-00:00, Tue 20:00-00:00, Monday closed. Sunday evening is a regular day; no holiday notice found.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "+34 958 049 114",
-       "why": "Right on the Paseo de los Tristes under the floodlit Alhambra: the natural stop after walking down from San Nicolás.",
-       "tip": "",
-       "cost": 20
-      },
-      {
-       "id": "o4",
-       "name": "Bar Ras",
-       "addr": "Carrera del Darro 6, 18010 Granada",
-       "lat": 37.1787,
-       "lng": -3.5909,
-       "area": "Carrera del Darro",
-       "dish": "Tapas with drinks on the riverside street",
-       "price": "€€ €15-25",
-       "hours": "Sun 10:00-16:00 and 18:00-23:45 (closed Tuesdays)",
-       "onDate": "likely open (checked 24 Oct): granadadirect (updated 25 Aug 2026): Wed-Sun 10:00-16:00 and 18:00-23:45, Mon 10:00-16:00, Tuesday closed.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "+34 633 693 456",
-       "why": "On the Carrera del Darro between Paseo de los Tristes and Plaza Nueva, so it fits the walk back to the hotel.",
-       "tip": "",
-       "cost": 20
-      },
-      {
-       "id": "o5",
-       "name": "Mesón El Yunque",
-       "addr": "Placeta de San Miguel Bajo 3, 18010 Granada",
-       "lat": 37.1807,
-       "lng": -3.5972,
-       "area": "Albaicín (8 min from San Nicolás)",
-       "dish": "Albaicín mesón on a quiet square: tapas and raciones",
-       "price": "€€ €15-25",
-       "hours": "11:30-17:00 and 18:30-24:00 (closed Tuesdays)",
-       "onDate": "likely open (checked 24 Oct): granadadirect Albaicín bars (updated 30 Jun 2026): 'de 11:30 a 17:00 y de 18:30 a 24:00', 'Martes cerrado'.",
-       "booking": "walk-in",
-       "web": "",
-       "phone": "+34 958 800 090",
-       "why": "The pick if they would rather stay up in the Albaicín after sunset than walk down first.",
-       "tip": "",
-       "cost": 20
-      }
-     ],
-     "choice": 0,
-     "id": "d3-13"
-    }
-   ],
-   "drive": {
-    "headline": "The long one: about 5 h 50 at the wheel, 500 km, no tolls. Fill up in Villena",
-    "total": "5 h 40 in Google's forecast, 5 h 50–6 h 45 with the town ends and parking: Valencia to Villena 1 h 20 (1 h 10–1 h 35), Villena to Lorca 1 h 50 (1 h 30–2 h 05), Lorca to Guadix 1 h 40 (1 h 25–2 h 00), Guadix to Granada 50–65 minutes. The plan allows for each of these, plus two 10-minute comfort stops.",
-    "route": "V-31, A-7 past Alzira, A-35 past Xàtiva, then the A-33 and A-31 to Villena. From Villena, the CV-81 to Yecla, the A-33 past Jumilla and the A-30 past Cieza to Murcia, then the A-7 west to Lorca. Not via Alicante: the A-7 at Crevillent has roadworks on all lanes until 31 Dec 2026, and keep off the tolled AP-7 to Cartagena. From Lorca, the A-7 and A-91 to the A-92N past Vélez Rubio and Baza, then the A-92 over the Puerto de la Mora and the A-44/GR-30 into Granada, and the hotel's own route to Calle Párraga past the cameras. Skip the satnav's shortcut at exit 250 (Víznar/Alfacar): narrow and twisty at dusk.",
-    "tolls": "None: all free autovía.",
-    "fuel": "You must fill up today. By Villena the car has done about 485 km. Fill up on the way out of Villena towards Yecla (JBM or Repsol, 06:00–22:00, about €1.74 a litre for 95 in October). Back-ups: the 24-hour Galp on Avenida de Alicante, Villena, or the 24-hour BP at Avinguda d'Aragó 6 in Valencia, 2 minutes from the hotel on the way out.",
-    "breaks": "Coffee in Villena (1 h 20 in; use the toilets, as the A-33 past Yecla has few service areas). Abades Sierra Espuña, A-7 km 606, southbound side, 20 minutes before Lorca. Lunch in Lorca. Venta del Peral, A-92N km 354, an hour after Lorca. Coffee in Guadix.",
-    "daylight": "Sunrise 08:20 (light from 07:50); sunset 18:03 on the Puerto de la Mora and 18:04 in Granada. Leaving Guadix by 16:30 puts you over the pass at about 16:50, in daylight.",
-    "risks": "Frost or fog in the morning on the Altiplano (Yecla and Jumilla, 600 m) and on the Baza plateau (800–1,000 m). The Puerto de la Mora (1,390 m) is the highest point of the trip: the DGT closed it for snow on 2 Feb 2026, and black ice after sunset is the realistic risk. A right lane is closed at A-7 km 375.5–377.5 (Massalavés). Granada's Christmas traffic plan can divert traffic from 17:00 to 21:00 near the Acera del Darro. Low sun ahead on the afternoon legs: bring sunglasses.",
-    "check": "Saturday evening and Sunday morning: infocar.dgt.es or phone 011 for the A-92 at the Puerto de la Mora, and aemet.es for snow or fog. If the pass is closed, the DGT's detour is the A-308 from Darro via Iznalloz to the A-44 (used in Feb 2026), or wait in Guadix. Spanish rental cars carry no chains, and you need none unless the DGT declares a red level. Make sure the Sercotel has registered your plate and sent its route in.",
-    "sources": "Google Maps with each departure time, ViaMichelin, Rome2rio, OSRM and Valhalla; DGT roadworks feed; fuel prices from Spain's official register. Checked 23 Oct 2026; the DGT publishes its Christmas traffic plan in mid-December."
-   },
-   "prep": [
-    "Car out of the Westin's garage by 08:10; you leave at 08:15",
-    "The evening before and this morning: infocar.dgt.es or phone 011 for snow or ice on the A-92 Puerto de la Mora, and fog on the A-33 and A-92N",
-    "Fill up in Villena after coffee: about 500 km today, the car's longest day",
-    "Satnav via Yecla (A-33), not Alicante: the A-7 at Crevillent has roadworks on all lanes",
-    "Casa Cándido booked for 13:05; confirm the Sercotel has registered your plate and sent its route in"
-   ],
-   "planB": [
-    {
-     "id": "b1",
-     "name": "Hammam Al Ándalus",
-     "addr": "Calle Santa Ana 16, 18009 Granada",
-     "kind": "rain",
-     "note": "Warm baths and massage, bookable 2-hour sessions",
-     "hours": "Daily sessions from 10:00 every 2 h (book ahead)",
-     "lat": 37.1776,
-     "lng": -3.594,
-     "type": "sight"
-    },
-    {
-     "id": "b2",
-     "name": "Monasterio de San Jerónimo",
-     "addr": "Calle Rector López Argüeta 9, 18001 Granada",
-     "kind": "rain",
-     "note": "Spectacular painted church, rarely crowded",
-     "hours": "27 Dec 11:00-13:00 and 15:00-18:00; 28 Dec 10:00-13:00 and 15:00-18:00",
-     "lat": 37.1794,
-     "lng": -3.6045,
-     "type": "sight"
-    },
-    {
-     "id": "b3",
-     "name": "Zambra flamenco show",
-     "addr": "Camino del Sacromonte, 18010 Granada",
-     "kind": "rain",
-     "note": "Indoor evening show in a cave",
-     "hours": "Nightly, e.g. Cueva La Rocío 20:00-23:00 hourly",
-     "lat": 37.1816,
-     "lng": -3.5792,
      "type": "sight"
     }
    ]
@@ -5667,7 +5077,7 @@
   },
   {
    "id": "a-sixt",
-   "text": "Sixt: automatic estate or SUV, Barcelona T1 Sat 26 Dec 08:50 → Sevilla Santa Justa Tue 29 Dec 17:00",
+   "text": "Sixt: automatic estate or SUV, Barcelona T1 Sun 27 Dec 08:50 → Sevilla Santa Justa Tue 29 Dec 17:00",
    "done": false
   },
   {
@@ -5677,8 +5087,8 @@
   },
   {
    "id": "a-hotels",
-   "text": "Book the five hotels on flexible member rates",
-   "done": true
+   "text": "Book the hotels",
+   "done": false
   },
   {
    "id": "a-hotel-emails",
@@ -5696,8 +5106,8 @@
    "done": false
   },
   {
-   "id": "a-carmela",
-   "text": "Casa Carmela, Sat 26 Dec 14:45, paella valenciana ordered ahead",
+   "id": "a-pepica",
+   "text": "Paella lunch at La Pepica, Sun 27 Dec 14:45",
    "done": false
   },
   {
@@ -5707,7 +5117,7 @@
   },
   {
    "id": "a-canalla",
-   "text": "Canalla Bistro, Sat 26 Dec 20:30",
+   "text": "Canalla Bistro, Sun 27 Dec 20:30",
    "done": false
   },
   {
@@ -5879,7 +5289,7 @@
   {
    "id": "a-sixt",
    "phase": "now",
-   "title": "Sixt: automatic estate or SUV, Barcelona T1 Sat 26 Dec 08:50 → Sevilla Santa Justa Tue 29 Dec 17:00",
+   "title": "Sixt: automatic estate or SUV, Barcelona T1 Sun 27 Dec 08:50 → Sevilla Santa Justa Tue 29 Dec 17:00",
    "due": "By 25 Oct",
    "status": "To book · price not checked",
    "cost": "Estimate €450–750 with the one-way fee",
@@ -5890,14 +5300,14 @@
    ],
    "steps": [
     "Open sixt.com (choose Spain), Pick-up: 'Barcelona Airport (BCN)' Terminal 1; tick 'return to a different branch': 'Sevilla Santa Justa Station'.",
-    "Dates 26/12/2026 08:50 and 29/12/2026 17:00; driver age 25+; Search.",
+    "Dates 27/12/2026 08:50 and 29/12/2026 17:00; driver age 25+; Search.",
     "Filter Transmission = Automatic, Vehicle type = Estate (or SUV); open 'Details' to read the ACRISS code and luggage count.",
     "Choose 'Pay later' if offered (flexible); choose a protection package (zero-excess if travel insurance does not cover the excess).",
     "Add additional drivers; enter driver details and card; confirm and keep the reservation number."
    ],
    "url": "https://www.sixt.com/",
    "link": "Sixt",
-   "note": "Choose 'Pay later' so you can cancel for free, and filter for Automatic and Estate (codes IWAR or SWAR) or a mid-size automatic SUV (IFAR or SFAR). Check the luggage count. Note the excess in the quote, then either take Sixt's zero-excess cover or make sure your travel insurance covers at least that amount. At pick-up, check there's a V-16 beacon and a reflective vest in the car (both legally needed since Jan 2026, and the renter is responsible), and ask whether it has a Via-T toll tag."
+   "note": "Pick-up is now Sun 27 Dec at 08:50 (T1 is open 24 hours). If you've already booked for the 26th, change the pick-up date. The return (Santa Justa, 29 Dec) may move with the Granada replan. Choose 'Pay later' so you can cancel for free, and filter for Automatic and Estate (codes IWAR or SWAR) or a mid-size automatic SUV (IFAR or SFAR). Check the luggage count. Note the excess in the quote, then either take Sixt's zero-excess cover or make sure your travel insurance covers at least that amount. At pick-up, check there's a V-16 beacon and a reflective vest in the car (both legally needed since Jan 2026, and the renter is responsible), and ask whether it has a Via-T toll tag."
   },
   {
    "id": "a-bonvoy",
@@ -5921,7 +5331,7 @@
    "phase": "now",
    "title": "Book the hotels",
    "due": "By 24 Oct",
-   "status": "All five booked",
+   "status": "Granada dates to sort out",
    "cost": "",
    "need": [
     "Lead guest's name, email and phone",
@@ -5929,11 +5339,12 @@
     "Bonvoy number"
    ],
    "steps": [
-    "Done: the Renaissance Barcelona (24–26 Dec), the Westin Valencia (26 Dec), the Sercotel Granada Suites (27–29 Dec), two rooms at the AC Hotel Ciudad de Sevilla (29 Dec–1 Jan) and the Moxy Barcelona (1 Jan)."
+    "Done: the Renaissance Barcelona (25–27 Dec, €912), the Westin Valencia (27 Dec, €345), two rooms at the AC Hotel Ciudad de Sevilla (29 Dec–1 Jan) and the Moxy Barcelona (1 Jan).",
+    "To sort out: the Sercotel Granada Suites (booked 27–29 Dec) overlaps the Westin on the 27th. Free cancellation until 23:59 on 24 Dec."
    ],
    "url": "https://www.marriott.com/",
    "link": "Marriott",
-   "note": "The Granada booking can be cancelled free until 23:59 on 24 Dec and is charged on 23 Dec."
+   "note": "Granada is being replanned, and Seville may move with it."
   },
   {
    "id": "a-hotel-emails",
@@ -5943,23 +5354,23 @@
    "status": "To do",
    "need": [
     "The confirmation numbers",
-    "The car's plate number for the Granada hotel (you'll get it at pick-up on 26 Dec: send it then)"
+    "The car's plate number for the Granada hotel (you'll get it at pick-up on 27 Dec: send it then)"
    ],
    "steps": [
     "Find each hotel's email in its Marriott confirmation, or use the chat in the Bonvoy app.",
     "Copy the Spanish text below, fill in the names and numbers in [brackets], and send.",
-    "Send the Granada email again with the plate as soon as you have the car on 26 Dec: Granada fines cars that pass its cameras unregistered."
+    "Send the Granada email again with the plate as soon as you have the car on 27 Dec: Granada fines cars that pass its cameras unregistered."
    ],
    "emails": [
     {
      "to": "Renaissance Barcelona Hotel (hotel email from the Marriott confirmation, the Bonvoy app chat, or +34 932 723 810)",
-     "subject": "Reserva [n.º confirmación] - llegada 25 dic 08:20 / Arrival 25 Dec 08:20",
-     "es": "Buenos días: Tenemos una reserva del 24 al 26 de diciembre a nombre de [Nombre Apellido], n.º [confirmación], 3 adultos. Nuestro vuelo SQ388 aterriza a las 06:40 del 25 de diciembre y llegaremos al hotel hacia las 08:20. Por favor, no cancelen la reserva por no presentación la noche del 24: queremos la habitación lista a nuestra llegada. Muchas gracias. Saludos, [Nombre]"
+     "subject": "Reserva [n.º confirmación] - llegada 25 dic 08:20 / Early arrival 25 Dec 08:20",
+     "es": "Buenos días: Tenemos una reserva del 25 al 27 de diciembre a nombre de [Nombre Apellido], n.º [confirmación], 3 adultos. Nuestro vuelo aterriza a las 06:40 del 25 de diciembre y llegaremos al hotel hacia las 08:20. Si hay una habitación disponible, ¿sería posible hacer el check-in anticipado? Si no, ¿pueden guardarnos el equipaje hasta las 15:00? Muchas gracias. Saludos, [Nombre]"
     },
     {
      "to": "The Westin Valencia (hotel email from the Marriott confirmation, or +34 963 625 900)",
-     "subject": "Reserva [n.º] 26 dic - llegada en coche / arrival by car",
-     "es": "Buenos días: Llegamos el 26 de diciembre hacia las 16:15 en coche de alquiler (reserva [n.º], 3 adultos) y usaremos el garaje del hotel. El domingo 27 saldremos a las 08:15: ¿el desayuno abre a las 07:00 ese día? Gracias, [Nombre]"
+     "subject": "Reserva [n.º] 27 dic - llegada en coche / arrival by car",
+     "es": "Buenos días: Llegamos el domingo 27 de diciembre hacia las 16:15 en coche de alquiler (reserva [n.º], 3 adultos) y usaremos el garaje del hotel. Gracias, [Nombre]"
     },
     {
      "to": "Sercotel Granada Suites (message through your booking app, or +34 958 614 807)",
@@ -5967,7 +5378,7 @@
      "es": "Buenos días: Llegamos el 27 de diciembre hacia las 17:30 en coche de alquiler (reserva [n.º], 3 adultos). Les enviamos la matrícula [matrícula] para que la registren en el acceso al centro, y quisiéramos una plaza en su aparcamiento. ¿Nos confirman el precio, la altura máxima y la ruta de llegada recomendada desde la GR-30? El 29 de diciembre saldremos a las 08:15. Gracias, [Nombre]"
     }
    ],
-   "note": "The Renaissance one matters most: the room is booked from 24 Dec and you only arrive on the 25th, so they must not cancel it as a no-show."
+   "note": "Ask the Renaissance for early check-in, or to keep the bags, on Christmas morning."
   },
   {
    "id": "a-sagrada",
@@ -6020,32 +5431,31 @@
    "note": "Its 2026 Christmas menu PDF also has a group-conditions page saying menus are for 15 people or more: ask them to confirm a table for 3 is fine."
   },
   {
-   "id": "a-carmela",
+   "id": "a-pepica",
    "phase": "now",
-   "title": "Casa Carmela, Sat 26 Dec 14:45, paella valenciana ordered ahead",
-   "due": "By 31 Oct",
+   "title": "Paella lunch at La Pepica, Sun 27 Dec 14:45",
+   "due": "Soon",
    "status": "To book",
-   "cost": "€50 per person minimum",
+   "cost": "About €35–50 per person",
    "need": [
     "Name, email, +65 mobile",
-    "The paella order in the comments"
+    "The paella order"
    ],
    "steps": [
-    "Open casa-carmela.com/es/reservar and use 'CONSULTA CALENDARIO' (CoverManager).",
-    "3 people, 26 Dec 2026, 14:45 (or nearest).",
-    "In comments write: 'Encargo: paella valenciana para 3 personas'.",
-    "Wait for the restaurant's confirmation; if none within 48 h, send the email below or phone +34 963 710 073 / +34 696 017 989."
+    "Book on La Pepica's website or by phone for 3 people, Sunday 27 Dec, 14:45.",
+    "Ask to order a paella valenciana for 3 with the booking: it's cooked to order.",
+    "If you booked Casa Carmela for 26 Dec, cancel it: it's closed on Sundays, so it can't move to the 27th."
    ],
-   "url": "https://www.casa-carmela.com/es/reservar/",
-   "link": "Casa Carmela booking",
+   "url": "https://www.lapepica.com",
+   "link": "La Pepica",
    "emails": [
     {
-     "to": "reservas@casa-carmela.com",
-     "subject": "Reserva sábado 26 de diciembre, 14:45, 3 personas + paella",
-     "es": "Buenos días: Quisiera reservar una mesa para 3 personas el sábado 26 de diciembre de 2026 a las 14:45, a nombre de [Nombre Apellido], móvil +65 [número]. Querríamos encargar una paella valenciana para 3 personas. ¿Nos pueden confirmar la reserva y si necesitan alguna garantía? Muchas gracias."
+     "to": "La Pepica (booking form or phone +34 963 710 366)",
+     "subject": "Reserva domingo 27 de diciembre, 14:45, 3 personas + paella",
+     "es": "Buenos días: Quisiera reservar una mesa para 3 personas el domingo 27 de diciembre de 2026 a las 14:45, a nombre de [Nombre Apellido], móvil +65 [número]. Querríamos encargar una paella valenciana para 3 personas. Muchas gracias."
     }
    ],
-   "note": "The booking only counts once the restaurant confirms it. The paella must be ordered at least 24 hours ahead. 14:45 leaves room for a slow Sixt pick-up; the restaurant serves lunch until 16:00. Its own 2026 closures calendar (updated 13 Oct) doesn't list 26 Dec, so it's open that day."
+   "note": "Casa Carmela is closed on Sundays. La Pepica opens weekend lunchtimes in winter."
   },
   {
    "id": "a-dinners-bcn",
@@ -6081,7 +5491,7 @@
   {
    "id": "a-canalla",
    "phase": "now",
-   "title": "Canalla Bistro, Sat 26 Dec 20:30",
+   "title": "Canalla Bistro, Sun 27 Dec 20:30",
    "due": "By 31 Oct",
    "status": "To book",
    "need": [
@@ -6089,7 +5499,7 @@
    ],
    "steps": [
     "Open canallabistro.com/reservar.",
-    "3 people, 26 Dec, Dinner, 20:30.",
+    "3 people, 27 Dec, Dinner, 20:30.",
     "Enter details and confirm."
    ],
    "url": "https://www.canallabistro.com/reservar/",
