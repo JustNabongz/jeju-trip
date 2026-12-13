@@ -62,28 +62,28 @@
  "cars": [
   {
    "id": "car1",
-   "code": "Auto estate",
-   "company": "Sixt",
-   "model": "Automatic estate or SUV",
-   "fuel": "full to full",
+   "code": "Compact",
+   "company": "Avis",
+   "model": "BMW 1 Series or similar",
+   "fuel": "check the fuel policy on the voucher",
    "pickDate": "2026-12-27",
-   "pickTime": "08:50",
+   "pickTime": "10:00",
    "retDate": "2026-12-30",
-   "retTime": "17:00",
-   "branch": "Barcelona airport T1 (desk open 24 h)",
-   "retBranch": "Sevilla Santa Justa station (Saba P3, 08:00–21:00)",
-   "status": "Planned · to book",
-   "lat": 41.2887,
-   "lng": 2.0712,
-   "address": "Aeroport de Barcelona-El Prat, Terminal 1, 08820 El Prat de Llobregat",
-   "price": "About €450–750 with the one-way fee: an estimate, not a quote",
-   "cost": 600,
-   "hours": "T1 desk 24 h; Santa Justa 08:00–21:00 on Wed 30 Dec",
-   "web": "https://www.sixt.com/",
-   "note": "Ask for an automatic estate in the Škoda Octavia Combi class (about 600 L of boot) or an automatic SUV with 550 L or more. Sixt is rated 8.6/10 at Barcelona airport, the best of the brands with a desk in the terminal. 08:50 on the 27th to 17:00 on the 30th bills as 4 days. Book a free-cancellation rate now (automatics sell out at Christmas) and re-check prices in November. Name the class when you book, not a compact 'or similar': three big suitcases need the space.",
-   "bring": "Every driver: the physical Singapore licence card (not the Singpass digital one), an International Driving Permit and a passport. The main driver: a credit card in their own name with €2,000 or more of free limit for the deposit.",
-   "shuttle": "The rental desks are in the T1 arrivals hall and the cars are in the T1 car park next door.",
-   "alts": "Centauro (8.7/10) publishes a €190 one-way fee to Santa Justa, about €350–510 in total, but it's off-airport by shuttle and holds €1,500–2,000 unless you buy its no-excess cover (about €30–40 a day). Avoid Goldcar and OK Mobility, which are known for upselling, big deposits and fuel charges."
+   "retTime": "20:00",
+   "branch": "Avis Barcelona City Centre: Passeig de Gràcia 22, Saba car park level -1",
+   "retBranch": "Avis Seville Train Station: Estación AVE Santa Justa, Dev Parking P3, Via Auxiliar",
+   "status": "Booked",
+   "lat": 41.3901,
+   "lng": 2.168,
+   "address": "Passeig de Gràcia 22, 08007 Barcelona",
+   "price": "SGD 1,211.34 including Vehicle Cover (SGD 185.70), about €850",
+   "cost": 850,
+   "hours": "Pick-up desk 08:00–19:45 on Sun 27 Dec; Santa Justa 08:00–21:45 on Wed 30 Dec, with a 24-hour key box",
+   "phone": "08082840014 (on the booking)",
+   "web": "https://www.avis.com/",
+   "shuttle": "A 5-minute taxi from the Renaissance (about 1 km): take a large taxi for the cases.",
+   "bring": "Each driver's physical licence card, International Driving Permit and passport, and the credit card used for the booking.",
+   "note": "Booked through Singapore Airlines (KrisFlyer). A compact has about 380 litres of boot, which is tight for three large cases with three adults: if they won't fit, ask for an estate or a compact SUV at the desk, or upgrade in Avis's My Bookings now. If you need an automatic, check the booking says so. Before you drive off, check the V-16 beacon and a reflective vest are in the car."
   }
  ],
  "stays": [
@@ -279,7 +279,7 @@
   },
   {
    "t": "If the car breaks down",
-   "d": "Since 1 Jan 2026 Spanish cars carry a connected V-16 flashing beacon instead of warning triangles. Hazards on, beacon on the roof (from inside if you can), reflective vest on before you step out, and wait behind the barrier. Call 112 or the Sixt 24-hour number on the key tag."
+   "d": "Since 1 Jan 2026 Spanish cars carry a connected V-16 flashing beacon instead of warning triangles. Hazards on, beacon on the roof (from inside if you can), reflective vest on before you step out, and wait behind the barrier. Call 112 or the Avis roadside number on the key tag or rental papers."
   },
   {
    "t": "Pickpockets",
@@ -658,9 +658,9 @@
  },
  "alerts": [
   {
-   "id": "a3",
+   "id": "a4",
    "title": "Bookings to change for the new dates",
-   "text": "Sercotel Granada: the night of 28 Dec only. Sixt: pick up Sun 27 Dec 08:50 at T1, return Wed 30 Dec 17:00 at Santa Justa. Tickets: the Alhambra on Tue 29 Dec, the Mezquita on Wed 30 Dec, the Alcázar on the morning of Thu 31 Dec. If you've already bought non-refundable Alcázar tickets for 30 Dec, tell me and the 30th changes instead."
+   "text": "Sercotel Granada: the night of 28 Dec only. Tickets: the Alhambra on Tue 29 Dec, the Mezquita on Wed 30 Dec, the Alcázar on the morning of Thu 31 Dec. La Pepica: 15:15 on Sun 27 Dec. And check the Avis car will take three large cases."
   }
  ],
  "days": [
@@ -1435,16 +1435,16 @@
    "id": "d3",
    "title": "Coast road to Valencia",
    "city": "Barcelona → Valencia",
-   "note": "An early start for the coast road: about 4 hours of driving with coffee in Peñíscola, a booked paella lunch on the Malvarrosa beach, then Valencia's old town at sunset and the City of Arts and Sciences lit up.",
+   "note": "A slow breakfast, the car from Avis at 10:00, then the coast road: about 3 h 45 of driving with a coffee stop by the Ebro delta, a booked paella lunch on the Malvarrosa beach, then Valencia's old town at sunset and the City of Arts and Sciences lit up.",
    "stops": [
     {
      "name": "Breakfast at the hotel",
-     "time": "07:00",
+     "time": "08:00",
      "addr": "",
      "type": "food",
-     "mins": 55,
+     "mins": 60,
      "cost": 28,
-     "note": "Sunday: the CRU buffet opens at 07:00. An early start keeps the paella lunch in Valencia on time.",
+     "note": "Sunday: the CRU buffet opens at 07:00, so there's time for a slow breakfast before the car.",
      "lat": 41.3927,
      "lng": 2.1675,
      "area": "Renaissance Barcelona Hotel",
@@ -1452,102 +1452,53 @@
     },
     {
      "name": "Toilet time and check out",
-     "time": "07:55",
+     "time": "09:00",
      "addr": "",
      "type": "stay",
      "mins": 30,
      "cost": 0,
-     "note": "Taxi to T1 at 08:25 (large taxi for the cases): about 25 minutes and €37–42 (Sunday rate). Ask to be dropped at arrivals and follow the 'Car rental' signs.",
+     "note": "Then a large taxi to Avis on Passeig de Gràcia 22, about 5 minutes and €8–10.",
      "lat": 41.3927,
      "lng": 2.1675,
      "area": "Renaissance Barcelona Hotel",
      "id": "d3-2"
     },
     {
-     "name": "Pick up the rental car at T1",
-     "time": "08:50",
-     "addr": "Aeroport de Barcelona-El Prat, Terminal 1, 08820 El Prat de Llobregat",
+     "name": "Pick up the car at Avis",
+     "time": "10:00",
+     "addr": "Passeig de Gràcia 22, Saba car park level -1, 08007 Barcelona",
      "type": "move",
-     "mins": 50,
+     "mins": 35,
      "cost": 0,
-     "note": "The Sixt desk is in the T1 arrivals hall (open 24 hours, Sundays included); the cars are in the car park building opposite. Allow 40–60 minutes on a busy holiday-week morning: one of you queues while the others mind the bags. Each driver shows the physical licence card, the International Driving Permit and a passport; the main driver pays the deposit by credit card. Decline extras you don't need. Before you leave, check it's an automatic, the cases fit, the V-16 beacon and a reflective vest are in the car, the tank is full and whether there's a Via-T toll tag; save the 24-hour assistance number. Video the car all round.",
      "mode": "car",
      "info": true,
-     "lat": 41.2885,
-     "lng": 2.0714,
      "via": "taxi",
+     "lat": 41.3901,
+     "lng": 2.168,
+     "note": "The Avis desk is on level -1 of the Saba car park, open 08:00–19:45 today. Each driver shows the physical licence card, the International Driving Permit and a passport; the main driver pays the deposit by credit card. Before you leave, check the three cases fit, the V-16 beacon and a reflective vest are in the car and the fuel level, and video the car all round. Set the satnav to La Pepica, València.",
      "id": "d3-3"
     },
     {
-     "name": "Comfort stop: Àrea del Baix Ebre",
-     "time": "11:20",
+     "name": "Coffee and comfort stop: Àrea del Baix Ebre",
+     "time": "12:45",
      "addr": "AP-7 km 317, 43891 L'Aldea",
-     "type": "move",
-     "mins": 15,
-     "cost": 0,
-     "note": "About 1 h 40 from the airport and 35 minutes short of Peñíscola. Toilets, an Autogrill café and fuel, open 24 hours, on both sides of the AP-7. If you need one sooner, El Mèdol (AP-7 km 237) is 50 minutes in.",
+     "type": "cafe",
+     "mins": 10,
+     "cost": 4,
      "via": "drive",
-     "lat": 40.7644,
+     "lat": 40.76439,
      "lng": 0.6278,
      "hours": "Open 24 hours",
+     "note": "About 2 hours from Barcelona: toilets, an Autogrill café for a takeaway coffee, and fuel, on both sides of the AP-7. Keep it to 10 minutes to make the paella.",
      "id": "d3-4"
-    },
-    {
-     "slot": "d2_coffee_am",
-     "name": "Morning coffee in Peñíscola",
-     "time": "12:15",
-     "mins": 40,
-     "type": "cafe",
-     "note": "Peñíscola's walled old town sits on a rock in the sea, 10 minutes off the AP-7 at exit 43. Park in the Voramar underground car park on the Passeig Marítim, two minutes from Porto·Rico, and don't leave bags on show. The Papa Luna castle (open 10:30–17:30, €5, cards only) needs another hour, so save it. Winter café hours aren't published, so pick whichever is open. Back on the road by 12:55.",
-     "options": [
-      {
-       "id": "o1",
-       "name": "Porto·Rico Gastrobar",
-       "addr": "Avinguda del Papa Luna 2, 12598 Peníscola",
-       "lat": 40.362,
-       "lng": 0.4022,
-       "area": "Seafront, Playa Norte at the foot of the old town",
-       "dish": "All-day bar-restaurant on the promenade (menu 'for any time of day'): coffee, drinks and snacks",
-       "price": "€€ €5-10",
-       "hours": "Listed daily 11:00-00:00 (OpenStreetMap); winter hours not published",
-       "onDate": "likely open (checked 24 Oct): Porto·Rico is the terrace restaurant of Hotel RH Boutique Portocristo (same address and phone).",
-       "booking": "walk-in",
-       "web": "https://portorico.rest/",
-       "phone": "+34 964 48 07 18",
-       "why": "All-day seafront place with a view of the castle rock, on the walk between the car parks and the old town.",
-       "tip": "",
-       "cost": 8
-      },
-      {
-       "id": "o2",
-       "name": "El Peñón",
-       "addr": "Carrer dels Sants Màrtirs, 12598 Peníscola",
-       "lat": 40.3591,
-       "lng": 0.4073,
-       "area": "Old town, next to the castle",
-       "dish": "Fresh fish and shellfish from the Peñíscola fishermen's guild; good for coffee and a light early lunch",
-       "price": "€€ €25-40 for a meal",
-       "hours": "Not published",
-       "onDate": "unconfirmed (checked 24 Oct): The official site gives only booking phones (964 48 07 16 / 635 53 80 97), with no hours or winter closure dates. It is an old-town restaurant, and many old-town places close in winter.",
-       "booking": "phone ahead",
-       "web": "https://www.elpenyon.es/",
-       "phone": "+34 964 48 07 16",
-       "why": "Right by the castle entrance, so it fits the castle visit.",
-       "tip": "",
-       "cost": 32
-      }
-     ],
-     "choice": 0,
-     "via": "drive",
-     "id": "d3-5"
     },
     {
      "slot": "d2_lunch",
      "name": "Paella lunch",
-     "time": "14:45",
+     "time": "15:15",
      "mins": 75,
      "type": "food",
-     "note": "Paella is a lunch dish and kitchens close about 16:00, so book a 14:45 table and order the paella when you book: it takes 25–45 minutes and comes by the pan. Casa Carmela is closed on Sundays, so La Pepica, on the same beach since 1898 and open weekend lunchtimes in winter, comes first; you can drive straight there from the motorway.",
+     "note": "Paella is a lunch dish and kitchens close about 16:00, so book a 15:15 table (lunch runs until 16:00) and order the paella when you book: it takes 25–45 minutes and comes by the pan. Casa Carmela is closed on Sundays, so La Pepica, on the same beach since 1898 and open weekend lunchtimes in winter, comes first; you can drive straight there from the motorway.",
      "options": [
       {
        "id": "o1",
@@ -1606,21 +1557,21 @@
      ],
      "choice": 0,
      "via": "drive",
-     "id": "d3-6"
+     "id": "d3-5"
     },
     {
      "name": "Park and check in",
-     "time": "16:15",
+     "time": "16:40",
      "addr": "",
      "type": "stay",
-     "mins": 35,
+     "mins": 25,
      "cost": 0,
      "note": "Through Malva-rosa and over to the Pla del Real, about 10 minutes. The Westin's underground garage is €23 a day, with a 2.20 m height limit (mind a roof box); there's no booking, and the hotel says there's normally space. The way in and out stays clear of the old town's camera zone. Then a taxi into the old town, about 8 minutes and €6–10, or a 20-minute walk through the Turia gardens.",
      "via": "drive",
      "lat": 39.4729,
      "lng": -0.3608,
      "area": "The Westin Valencia",
-     "id": "d3-7"
+     "id": "d3-6"
     },
     {
      "name": "Miguelete tower at sunset",
@@ -1631,17 +1582,17 @@
      "hours": "Open 10:00-18:45",
      "web": "https://catedraldevalencia.es/el-miguelete/",
      "note": "207 steps up the cathedral's bell tower for the sunset at 17:43 over the old town's domes; open 10:00–18:45, last entry 18:15, every day. Pay at the door (€3). Below it, Plaza de la Reina has a Christmas craft fair (16:30–21:00 last year), and the Tapinería Christmas market is two minutes away (weekends until 20:30). If stairs don't appeal, the Lonja de la Seda nearby is open until 19:00 (€2).",
-     "time": "17:05",
+     "time": "17:20",
      "via": "taxi",
-     "id": "d3-8",
+     "id": "d3-7",
      "lat": 39.4755,
      "lng": -0.3753
     },
     {
      "slot": "d2_coffee_pm",
      "name": "Afternoon horchata or coffee",
-     "time": "17:55",
-     "mins": 40,
+     "time": "18:10",
+     "mins": 35,
      "type": "cafe",
      "note": "Horchata (tiger-nut milk) with fartons for dunking is Valencia's own; Santa Catalina has served it since the 1800s. Winter is also chocolate season.",
      "options": [
@@ -1719,7 +1670,7 @@
       }
      ],
      "choice": 0,
-     "id": "d3-9"
+     "id": "d3-8"
     },
     {
      "name": "City of Arts and Sciences, lit up",
@@ -1730,9 +1681,9 @@
      "hours": "Exterior walkways, pools and bridges are open…",
      "web": "https://www.cac.es",
      "note": "Calatrava's white buildings and pools are free to walk around and look best floodlit after dark, about 10 minutes by taxi from the old town. Last year a Christmas market ran here daily 11:00–23:00, with the lights on from 18:00; the 2026 programme is due in November. Then a short taxi to Ruzafa for dinner.",
-     "time": "18:50",
+     "time": "19:00",
      "via": "taxi",
-     "id": "d3-10",
+     "id": "d3-9",
      "lat": 39.4562,
      "lng": -0.3535
     },
@@ -1765,7 +1716,7 @@
      ],
      "choice": 0,
      "via": "taxi",
-     "id": "d3-11"
+     "id": "d3-10"
     },
     {
      "slot": "d2_dessert",
@@ -1831,28 +1782,27 @@
       }
      ],
      "choice": 0,
-     "id": "d3-12"
+     "id": "d3-11"
     }
    ],
    "drive": {
-    "headline": "About 4 h 10 at the wheel, 365 km, one toll (€11–13.50)",
-    "total": "4 h 10 in Google's forecast, 4 h 10–5 h 10 door to door: T1 to Peñíscola 2 h 20 (2 h 00–2 h 50), Peñíscola to Valencia 1 h 40 (1 h 25–2 h 00), then 10–20 minutes across Valencia to the hotel. On top of that, allow 40–60 minutes at the Sixt desk before you drive off.",
-    "route": "T1, C-31 south, C-32 through the Garraf tunnels past Sitges, then the AP-7 south past Tarragona and the Ebro delta to exit 43 (Benicarló/Peñíscola) and the CV-141. After coffee, the AP-7 south past Castelló and Sagunt, then the V-21 into Valencia. On the V-21 the left lane from km 10 to 16 is a BUS-VAO car-share lane: use it only if the signs allow a car with three people.",
+    "headline": "About 3 h 45 at the wheel, 350 km, one toll if you take the C-32 (€11–13.50)",
+    "total": "About 3 h 30–4 h from Passeig de Gràcia to the Malvarrosa: city streets to the motorway, the AP-7 south, and the V-21 into Valencia, with one 10-minute stop by the Ebro delta. Then 10 minutes across Valencia to the Westin. Allow 30–35 minutes at the Avis desk before you drive off.",
+    "route": "From the Saba car park, follow the satnav out to the B-10 Ronda Litoral and the C-31/C-32 south through the Garraf tunnels past Sitges (toll), or the toll-free B-23 and AP-7 via Martorell, about 15 minutes longer. Then the AP-7 south past Tarragona and the Ebro delta, and on past Castelló and Sagunt to the V-21 into Valencia. On the V-21 the left lane from km 10 to 16 is a BUS-VAO car-share lane: use it only if the signs allow a car with three people.",
     "tolls": "Only the C-32 leaving the airport: about €11–13.50 (the Vallcarca barrier is €8.42 at weekends and holidays, plus Cubelles). Use the lanes with the card or cash symbol, not the 'T'-only Via-T lanes. The AP-7 is free. Toll-free option: the B-23 via Molins de Rei and Martorell, about 15 minutes longer. Don't take the C-31 Garraf coast road: narrow cliff bends.",
-    "fuel": "The car comes full and goes back full. Today's 365 km uses about 25 litres, so no stop is needed. If you want to top up cheaply, BonÀrea at the CV-141/CV-140 junction into Peñíscola is open 24 hours.",
-    "breaks": "Àrea del Baix Ebre, AP-7 km 317, about 1 h 40 in (toilets, café, fuel, 24 h). Earlier: El Mèdol (km 237). Later: Benicarló (km 358), 10 minutes before the exit. On the Valencia leg: La Plana (km 445) or Sagunt (km 479.5).",
+    "fuel": "Check the fuel level at pick-up. Today's 350 km uses about 25 litres, so one tank covers the day.",
+    "breaks": "Àrea del Baix Ebre, AP-7 km 317, about 2 hours in (toilets, café, fuel, 24 h). Later: Benicarló (km 358), La Plana (km 445) or Sagunt (km 479.5).",
     "daylight": "Sunrise 08:16, sunset 17:44 in Valencia. All driving in daylight.",
     "risks": "Sunday morning, so leaving Barcelona should be light: in past years the DGT's Christmas peaks were Friday evening, Saturday morning and Sunday evening, and this drive is done by mid-afternoon. Strong north-west winds are common around the Ebro delta in winter, and there can be early fog on the coast. The Garraf tunnels and the C-31 by the airport are 80 km/h with fixed cameras. Roadworks at AP-7 km 356 (Benicarló) may still be there.",
     "check": "The evening before: transit.gencat.cat for the Catalan roads, infocar.dgt.es for the AP-7 south of Catalonia, and aemet.es for wind warnings.",
     "sources": "Google Maps with each departure time, ViaMichelin, Rome2rio, OSRM and Valhalla; DGT roadworks feed; fuel prices from Spain's official register. Checked 23 Oct 2026; the DGT publishes its Christmas traffic plan in mid-December."
    },
    "prep": [
-    "Every driver: physical Singapore licence card, International Driving Permit and passport",
-    "Main driver: the credit card used for the Sixt booking, with €2,000+ free for the deposit",
-    "At Sixt, check before you drive off: automatic, the three cases fit under the cover, a V-16 beacon and a reflective vest are in the car, the tank is full. Video the car all round",
+    "Avis at 10:00, Passeig de Gràcia 22 (Saba car park, level -1): each driver's physical licence card, International Driving Permit and passport, and the credit card used for the booking",
+    "At Avis, check before you drive off: the three cases fit, a V-16 beacon and a reflective vest are in the car, the fuel level. Video the car all round",
     "Once you have the car, email the plate number to the Granada hotel (text in Trip info)",
-    "Satnav to the Voramar car park, Peñíscola. Card ready for the C-32 toll (about €11–13.50)",
-    "La Pepica 14:45 with paella ordered when you book (Casa Carmela is closed on Sundays)"
+    "Satnav to La Pepica, Avinguda de Neptú 6, València. Card ready for the C-32 toll (about €11–13.50), or take the toll-free B-23 via Martorell",
+    "La Pepica at 15:15 with paella ordered when you book (Casa Carmela is closed on Sundays)"
    ],
    "planB": [
     {
@@ -3263,7 +3213,7 @@
      "type": "move",
      "mins": 25,
      "cost": 0,
-     "note": "Follow the station's main access road off Avenida de Kansas City to its end, turn right, and enter the Saba P3 car park; then follow 'Alquiler de vehículos / Rent a car' to the Sixt bays (desk 08:00–21:00). Photograph the fuel gauge, the odometer and the car, hand over the keys and ask for a signed check-in. Set the booking to end at 17:00 on Wed 30 Dec; later may cost an extra day. Then a taxi from the station rank.",
+     "note": "Avis's return area is in the station's P3 car park (Dev Parking P3, Via Auxiliar), signed 'Alquiler de vehículos / Rent a car'; the desk is open 08:00–21:45, with a 24-hour key box. Photograph the fuel gauge, the odometer and the car, and keep the fuel receipt. The booking ends at 20:00, so 16:30 leaves plenty of slack. Then a taxi from the station rank.",
      "mode": "car",
      "info": true,
      "via": "drive",
@@ -3650,7 +3600,7 @@
     "Car out of the hotel car park at about 08:55; you leave at 09:00",
     "Satnav to Parking La Ribera, Córdoba (A-4 exit 401), not the Mezquita: the old town is camera-controlled",
     "Mezquita tickets for 11:35 and lunch at Casa Pepe at 13:05; leave the Córdoba car park by about 14:45",
-    "Fill up on Avenida de Kansas City, keep the receipt, and have the car at Santa Justa by 16:30 (booking ends 17:00)",
+    "Fill up on Avenida de Kansas City, keep the receipt, and have the car at Santa Justa by 16:30 (the booking ends at 20:00)",
     "Las Setas 17:45, the flamenco (Casa de la Memoria 19:30) and Kiosco de las Flores 21:00 on your phones"
    ],
    "drive": {
@@ -3662,7 +3612,7 @@
     "breaks": "Apolo XV at A-4 km 482 (La Campana) if you need one.",
     "daylight": "All in daylight: you're back by 16:30, and sunset is 18:15.",
     "risks": "Morning fog in the Guadalquivir valley: allow 15–30 minutes more if the DGT reports it. Lane closures on the last 5 km of the A-4 into Seville (km 531.9–535.3) until January. A red-light camera at the Santa Justa junction.",
-    "check": "Tuesday evening: infocar.dgt.es or phone 011 for fog. Read the Sixt voucher for its late-return rule.",
+    "check": "Tuesday evening: infocar.dgt.es or phone 011 for fog. The Avis booking ends at 20:00, so there's slack if Córdoba runs long.",
     "sources": "Google Maps with each departure time, ViaMichelin, Rome2rio, OSRM and Valhalla; DGT roadworks feed; fuel prices from Spain's official register. Checked 23 Oct 2026; the DGT publishes its Christmas traffic plan in mid-December."
    },
    "planB": [
@@ -4903,7 +4853,7 @@
   },
   {
    "id": "a-sixt",
-   "text": "Sixt: automatic estate or SUV, Barcelona T1 Sun 27 Dec 08:50 → Sevilla Santa Justa Wed 30 Dec 17:00",
+   "text": "Avis car: Barcelona Sun 27 Dec 10:00 → Seville Santa Justa Wed 30 Dec 20:00",
    "done": false
   },
   {
@@ -4933,7 +4883,7 @@
   },
   {
    "id": "a-pepica",
-   "text": "Paella lunch at La Pepica, Sun 27 Dec 14:45",
+   "text": "Paella lunch at La Pepica, Sun 27 Dec 15:15",
    "done": false
   },
   {
@@ -5115,25 +5065,23 @@
   {
    "id": "a-sixt",
    "phase": "now",
-   "title": "Sixt: automatic estate or SUV, Barcelona T1 Sun 27 Dec 08:50 → Sevilla Santa Justa Wed 30 Dec 17:00",
-   "due": "By 25 Oct",
-   "status": "To book · price not checked",
-   "cost": "Estimate €450–750 with the one-way fee",
+   "title": "Avis car: Barcelona Sun 27 Dec 10:00 → Seville Santa Justa Wed 30 Dec 20:00",
+   "due": "Before you fly",
+   "status": "Booked · check the size",
+   "cost": "SGD 1,211.34 with Vehicle Cover (about €850)",
    "need": [
-    "Main driver's details and date of birth",
-    "A credit card (not debit) in the main driver's name, used again at pick-up",
-    "Names of any other drivers"
+    "Each driver's licence card, International Driving Permit and passport",
+    "The credit card used for the booking"
    ],
    "steps": [
-    "Open sixt.com (choose Spain), Pick-up: 'Barcelona Airport (BCN)' Terminal 1; tick 'return to a different branch': 'Sevilla Santa Justa Station'.",
-    "Dates 27/12/2026 08:50 and 30/12/2026 17:00; driver age 25+; Search.",
-    "Filter Transmission = Automatic, Vehicle type = Estate (or SUV); open 'Details' to read the ACRISS code and luggage count.",
-    "Choose 'Pay later' if offered (flexible); choose a protection package (zero-excess if travel insurance does not cover the excess).",
-    "Add additional drivers; enter driver details and card; confirm and keep the reservation number."
+    "Check the car will take three large cases: the booking is a compact (BMW 1 Series or similar, about 380 litres of boot). If not, upgrade to an intermediate estate or a compact SUV in Avis's My Bookings.",
+    "If you need an automatic, check the booking says so: compacts in Spain are often manual.",
+    "Check what excess is left with the Vehicle Cover you bought, and that your travel insurance covers it.",
+    "At pick-up, check the V-16 beacon and a reflective vest are in the car, and video the car all round."
    ],
-   "url": "https://www.sixt.com/",
-   "link": "Sixt",
-   "note": "Pick-up is now Sun 27 Dec at 08:50 (T1 is open 24 hours). If you've already booked for the 26th, change the pick-up date. Return Wed 30 Dec at 17:00 at Santa Justa. Choose 'Pay later' so you can cancel for free, and filter for Automatic and Estate (codes IWAR or SWAR) or a mid-size automatic SUV (IFAR or SFAR). Check the luggage count. Note the excess in the quote, then either take Sixt's zero-excess cover or make sure your travel insurance covers at least that amount. At pick-up, check there's a V-16 beacon and a reflective vest in the car (both legally needed since Jan 2026, and the renter is responsible), and ask whether it has a Via-T toll tag."
+   "url": "https://www.avis.com/",
+   "link": "Avis",
+   "note": "Booked through Singapore Airlines (KrisFlyer). The reference is on the car card in Trip info."
   },
   {
    "id": "a-bonvoy",
@@ -5264,7 +5212,7 @@
   {
    "id": "a-pepica",
    "phase": "now",
-   "title": "Paella lunch at La Pepica, Sun 27 Dec 14:45",
+   "title": "Paella lunch at La Pepica, Sun 27 Dec 15:15",
    "due": "Soon",
    "status": "To book",
    "cost": "About €35–50 per person",
@@ -5273,7 +5221,7 @@
     "The paella order"
    ],
    "steps": [
-    "Book on La Pepica's website or by phone for 3 people, Sunday 27 Dec, 14:45.",
+    "Book on La Pepica's website or by phone for 3 people, Sunday 27 Dec, 15:15.",
     "Ask to order a paella valenciana for 3 with the booking: it's cooked to order.",
     "If you booked Casa Carmela for 26 Dec, cancel it: it's closed on Sundays, so it can't move to the 27th."
    ],
@@ -5282,11 +5230,11 @@
    "emails": [
     {
      "to": "La Pepica (booking form or phone +34 963 710 366)",
-     "subject": "Reserva domingo 27 de diciembre, 14:45, 3 personas + paella",
-     "es": "Buenos días: Quisiera reservar una mesa para 3 personas el domingo 27 de diciembre de 2026 a las 14:45, a nombre de [Nombre Apellido], móvil +65 [número]. Querríamos encargar una paella valenciana para 3 personas. Muchas gracias."
+     "subject": "Reserva domingo 27 de diciembre, 15:15, 3 personas + paella",
+     "es": "Buenos días: Quisiera reservar una mesa para 3 personas el domingo 27 de diciembre de 2026 a las 15:15, a nombre de [Nombre Apellido], móvil +65 [número]. Querríamos encargar una paella valenciana para 3 personas. Muchas gracias."
     }
    ],
-   "note": "Casa Carmela is closed on Sundays. La Pepica opens weekend lunchtimes in winter."
+   "note": "Casa Carmela is closed on Sundays. La Pepica opens weekend lunchtimes in winter. Lunch runs until 16:00, so a 15:15 table works with the paella ordered ahead."
   },
   {
    "id": "a-dinners-bcn",
@@ -5577,11 +5525,11 @@
    "due": "When you book the car",
    "status": "To do",
    "need": [
-    "The excess amount from the Sixt quote"
+    "The excess left with the Avis Vehicle Cover (in the booking terms)"
    ],
    "steps": [
-    "Get the Sixt quote and note the excess.",
-    "Check your policy's rental-excess cap; if lower, buy Sixt's zero-excess package or a standalone excess policy."
+    "Check the Avis booking terms for the excess left with the Vehicle Cover you bought.",
+    "Check your policy's rental-excess cap; if it's lower, buy a standalone car-hire excess policy."
    ]
   },
   {
@@ -5646,7 +5594,7 @@
     "Taxis: AMB Mobilitat (Barcelona), FreeNow, Cabify, TxMAD (Madrid), Pide Taxi (Granada).",
     "Tickets: Renfe, Fever, the Sagrada Família app (tickets and audio guide).",
     "Google Maps: download offline maps for Barcelona–Valencia, Valencia–Granada and Granada–Córdoba–Seville.",
-    "Road conditions: bookmark infocar.dgt.es and transit.gencat.cat (Catalonia); DGT incidents also show in Google Maps and Waze. Save 112, the Guardia Civil traffic line 062 and the Sixt 24-hour number in every phone."
+    "Road conditions: bookmark infocar.dgt.es and transit.gencat.cat (Catalonia); DGT incidents also show in Google Maps and Waze. Save 112, the Guardia Civil traffic line 062 and Avis's roadside number in every phone."
    ]
   },
   {
@@ -5668,7 +5616,7 @@
    "status": "To do",
    "steps": [
     "Print each Alhambra, Alcázar and Sagrada Família ticket on A4: they carry your names and are checked against passports.",
-    "Save every other ticket and booking to your phones: the Vueling flight, Sixt, hotels, Cathedral, Setas, flamenco, light walk, Mezquita."
+    "Save every other ticket and booking to your phones: the Vueling flight, Avis, hotels, Cathedral, Setas, flamenco, light walk, Mezquita."
    ]
   },
   {
@@ -5678,7 +5626,7 @@
    "due": "Before you fly",
    "status": "To do",
    "steps": [
-    "Passports, each driver's licence card and IDP, and the credit card used for Sixt.",
+    "Passports, each driver's licence card and IDP, and the credit card used for the Avis booking.",
     "Type F plug adapters (two round pins).",
     "Warm layers, hats, gloves and grippy shoes: Granada mornings are near freezing.",
     "A small bag for New Year's Eve."
