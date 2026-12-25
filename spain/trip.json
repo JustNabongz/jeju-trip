@@ -1135,7 +1135,7 @@
    "id": "d2",
    "title": "The Sagrada Família and Park Güell",
    "city": "Barcelona",
-   "note": "Sant Esteve, a second holiday in Catalonia: shops are shut, but the sights open. The Sagrada Família at 09:15, lunch at Mercè Tapas & Drinks at 13:00, a rest, then Park Güell and the Casa del Guarda at 16:00.",
+   "note": "Sant Esteve, a second holiday in Catalonia: shops are shut, but the sights open. The Sagrada Família at 09:15, lunch at Mercè Tapas & Drinks at 13:00, a rest, Park Güell and the Casa del Guarda at 16:00, then churros in the Gothic Quarter as the lights come on.",
    "cal": {
     "label": "Sant Esteve · public holiday in Catalonia",
     "text": "Shops are shut and many restaurants serve a set holiday lunch (canelons are the dish of the day), so book meals."
@@ -1331,13 +1331,43 @@
     },
     {
      "id": "d2-9",
-     "name": "Afternoon coffee and dinner: to plan",
-     "time": "17:35",
+     "name": "Churros at Xurreria San Román",
+     "time": "17:50",
+     "type": "cafe",
+     "mins": 35,
+     "cost": 6,
+     "addr": "Carrer dels Banys Nous 8, 08002 Barcelona",
+     "lat": 41.3822,
+     "lng": 2.1751,
+     "area": "Gothic Quarter",
+     "via": "taxi",
+     "hours": "Sat 08:30–22:00 (Time Out); tomorrow is a holiday, so the hours may differ",
+     "web": "https://www.timeout.com/barcelona/restaurants/xurreria-san-roman",
+     "note": "Your afternoon coffee, Barcelona style: churros with a cup of thick xocolata desfeta to dip them in, at the family churros shop Manuel San Román opened in the Gothic Quarter in 1968. About 20 minutes by taxi from Park Güell: ask for Carrer dels Banys Nous, or Plaça de Sant Josep Oriol if the lanes are closed to cars."
+    },
+    {
+     "id": "d2-10",
+     "name": "Plaça de Sant Jaume and the Cathedral",
+     "time": "18:30",
+     "type": "view",
+     "mins": 45,
+     "cost": 0,
+     "addr": "Plaça de Sant Jaume, 08002 Barcelona",
+     "lat": 41.3826,
+     "lng": 2.1771,
+     "via": "walk",
+     "hours": "Squares, always open",
+     "note": "Four minutes' walk from the churros: the City Hall and the Generalitat face each other across the square, with the city's Christmas tree and nativity scene, lit after dark. Then the lanes up to the Cathedral. Shops are shut for the holiday, so it's quiet; mind your bags."
+    },
+    {
+     "id": "d2-11",
+     "name": "Dinner: to plan",
+     "time": "19:30",
      "type": "food",
      "mins": 0,
      "cost": 0,
      "addr": "",
-     "note": "Sant Esteve evening: a coffee near Park Güell or in Gràcia, and dinner. Still to plan."
+     "note": "Sant Esteve evening in the Gothic Quarter. Still to plan."
     }
    ],
    "planB": [
