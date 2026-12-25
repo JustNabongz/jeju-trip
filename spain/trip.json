@@ -668,7 +668,7 @@
    "id": "d1",
    "title": "Christmas Day in Barcelona",
    "city": "Barcelona",
-   "note": "Land at dawn and leave the cases at the hotel. Christmas morning is on Montjuïc, because most of Barcelona is shut: the cable car (open 10:00–14:30 today) and the view from the Palau Nacional, then lunch at Fiorito at 13:00. Check in for a rest, Casa Batlló at 16:30 and the lights, then dinner round the corner at 20:00.",
+   "note": "Land at dawn and leave the cases at the hotel. Coffee and breakfast at 08:30, then Christmas morning on Montjuïc, because most of Barcelona is shut: the cable car (open 10:00–14:30 today) and the view from the Palau Nacional, then lunch at Fiorito at 13:00. Check in for a rest, Casa Batlló at 16:30 and the lights, then dinner round the corner at 20:00.",
    "stops": [
     {
      "name": "Land at Barcelona T1 · SQ388",
@@ -687,12 +687,12 @@
     },
     {
      "name": "Leave the cases at the hotel",
-     "time": "08:25",
+     "time": "08:20",
      "addr": "",
      "type": "stay",
-     "mins": 25,
+     "mins": 10,
      "cost": 0,
-     "note": "Check-in is from 15:00. Leave the cases at reception and ask if the room can be ready by 14:30, when you're back from lunch. Freshen up in the lobby washrooms; Spain is 7 hours behind Singapore.",
+     "note": "Leave the cases at reception (check-in is from 15:00) and ask if the room can be ready by 14:30, when you're back from lunch. Freshen up in the lobby washrooms; Spain is 7 hours behind Singapore.",
      "via": "taxi",
      "lat": 41.3927,
      "lng": 2.1675,
@@ -700,17 +700,87 @@
      "id": "d1-2"
     },
     {
-     "name": "Christmas breakfast at the hotel",
-     "time": "08:50",
-     "addr": "",
-     "type": "food",
-     "mins": 50,
-     "cost": 28,
-     "note": "Most cafés are shut on Christmas morning, and the hotel's buffet at CRU (about €28) is right here. Europa Café on Diagonal opens at 08:00 if you'd rather go out.",
-     "lat": 41.3927,
-     "lng": 2.1675,
-     "area": "Renaissance Barcelona Hotel",
-     "id": "d1-3"
+     "id": "d1-3",
+     "slot": "d1_coffee_am",
+     "name": "Coffee and breakfast",
+     "time": "08:35",
+     "mins": 60,
+     "type": "cafe",
+     "note": "Your morning coffee comes first today, with breakfast at the same table. Most cafés are shut on Christmas morning, so these are the ones with a reason to be open.",
+     "options": [
+      {
+       "id": "o1",
+       "name": "Blanc (Mandarin Oriental Barcelona)",
+       "addr": "Passeig de Gràcia 38-40, 08007 Barcelona",
+       "lat": 41.3914,
+       "lng": 2.1669,
+       "area": "Passeig de Gràcia",
+       "dish": "Coffee first, then breakfast from the menu: pastries, eggs, fruit",
+       "price": "€€€ €15-40",
+       "hours": "Daily 07:00-23:00",
+       "onDate": "likely open (checked 24 Oct): the hotel's 2026 page says Blanc is 'Open daily from 7am to 11pm'.",
+       "booking": "walk-in or book",
+       "web": "https://www.mandarinoriental.com/en/barcelona/passeig-de-gracia/dine/blanc",
+       "phone": "+34 931 51 87 83",
+       "why": "Four minutes down Passeig de Gràcia, calm and warm, and open from 07:00 every day.",
+       "tip": "",
+       "cost": 25
+      },
+      {
+       "id": "o2",
+       "name": "CRU, the Renaissance's breakfast buffet",
+       "addr": "Carrer de Pau Claris 122, 08009 Barcelona",
+       "lat": 41.3927,
+       "lng": 2.1675,
+       "area": "Renaissance Barcelona Hotel",
+       "dish": "Buffet breakfast with coffee",
+       "price": "€€ about €28",
+       "hours": "Breakfast every morning",
+       "onDate": "open: it's your hotel's breakfast room.",
+       "booking": "walk-in",
+       "web": "",
+       "phone": "",
+       "why": "No walk at all, and the bags are already here.",
+       "tip": "",
+       "cost": 28
+      },
+      {
+       "id": "o3",
+       "name": "Europa Café",
+       "addr": "Avinguda Diagonal 469 (corner Villarroel), 08036 Barcelona",
+       "lat": 41.393,
+       "lng": 2.1467,
+       "area": "Esquerra de l'Eixample / Diagonal",
+       "dish": "Coffee and a Catalan breakfast: pa amb tomàquet, tortilla, pastries",
+       "price": "€€ €8-15",
+       "hours": "Opens 08:00",
+       "onDate": "likely open (checked 24 Oct): it published 2026 holiday menus that include 25 Dec, and opens at 08:00.",
+       "booking": "walk-in",
+       "web": "https://europacaferestaurant.com/ca/restaurant-menu-nadal/",
+       "phone": "+34 932 15 31 41",
+       "why": "A big, lively café-restaurant on Diagonal, about 9 minutes by taxi.",
+       "tip": "",
+       "cost": 12
+      },
+      {
+       "id": "o4",
+       "name": "Buenas Migas Passeig de Gràcia",
+       "addr": "Passeig de Gràcia 120, 08008 Barcelona",
+       "lat": 41.3975,
+       "lng": 2.1588,
+       "area": "Upper Passeig de Gràcia",
+       "dish": "Coffee, carrot cake, tiramisù, focaccia",
+       "price": "€ €5-10",
+       "hours": "Regular Fri 07:00-02:00; 25 Dec not stated",
+       "onDate": "unconfirmed (checked 24 Oct): its store page opens at 08:00 on Sundays and 07:00 on Fridays, with no holiday note.",
+       "booking": "walk-in",
+       "web": "https://www.buenasmigas.com/passeig-de-gracia",
+       "phone": "+34 932 38 55 49",
+       "why": "Simple, long-hours chain café on upper Passeig de Gràcia near La Pedrera.",
+       "tip": "",
+       "cost": 8
+      }
+     ]
     },
     {
      "name": "Toilet time",
@@ -719,7 +789,7 @@
      "type": "stay",
      "mins": 30,
      "cost": 0,
-     "note": "Leave at about 10:10 for Montjuïc: about 15 minutes by taxi (€13–17) to the cable car on Avinguda de Miramar.",
+     "note": "Back at the hotel's lobby washrooms. Leave at about 10:10 for Montjuïc: about 15 minutes by taxi (€13–17) to the cable car on Avinguda de Miramar.",
      "lat": 41.3927,
      "lng": 2.1675,
      "area": "Renaissance Barcelona Hotel",
@@ -730,7 +800,7 @@
      "name": "The cable car up Montjuïc",
      "time": "10:30",
      "type": "sight",
-     "mins": 50,
+     "mins": 60,
      "cost": 19,
      "addr": "Telefèric de Montjuïc, Avinguda de Miramar 30, 08038 Barcelona",
      "lat": 41.3689,
@@ -743,25 +813,10 @@
     },
     {
      "id": "d1-6",
-     "name": "Morning coffee at the Hotel Miramar",
-     "time": "11:35",
-     "type": "cafe",
-     "mins": 30,
-     "cost": 7,
-     "addr": "Plaça de Carles Ibáñez 3, 08038 Barcelona",
-     "lat": 41.3703,
-     "lng": 2.1715,
-     "area": "Montjuïc",
-     "via": "walk",
-     "web": "https://www.hotelmiramarbarcelona.com/",
-     "note": "A five-star hotel in a 1920s palace, six minutes' walk along Avinguda de Miramar from the cable car. Its lobby bar looks over the gardens and the port. Hotel bars open for their guests every day, Christmas included: ask if they'll serve non-guests. If they don't, have your coffee with lunch at Fiorito."
-    },
-    {
-     "id": "d1-7",
      "name": "The view from the Palau Nacional",
-     "time": "12:15",
+     "time": "11:45",
      "type": "view",
-     "mins": 20,
+     "mins": 30,
      "cost": 0,
      "addr": "Mirador del Palau Nacional, Parc de Montjuïc, 08038 Barcelona",
      "lat": 41.369,
@@ -769,7 +824,22 @@
      "area": "Montjuïc",
      "via": "taxi",
      "hours": "Terrace always open (the museum is shut today)",
-     "note": "A 5-minute taxi from the hotel. The terrace in front of the national art museum has Barcelona's classic view: down past the Magic Fountain and the two Venetian towers to Plaça d'Espanya, with the city and Tibidabo behind. Then walk down to lunch, about 20 minutes and all downhill: there are outdoor escalators beside the steps. A taxi takes 7 minutes if anyone's tired."
+     "note": "A 10-minute taxi from the cable car. The terrace in front of the national art museum (shut today) has Barcelona's classic view: down past the Magic Fountain and the two Venetian towers to Plaça d'Espanya, with the city and Tibidabo behind. Take your time here: lunch is a 25-minute walk away, all downhill, with outdoor escalators beside the steps."
+    },
+    {
+     "id": "d1-7",
+     "name": "Plaça d'Espanya",
+     "time": "12:35",
+     "type": "view",
+     "mins": 10,
+     "cost": 0,
+     "addr": "Plaça d'Espanya, 08015 Barcelona",
+     "lat": 41.3751,
+     "lng": 2.1491,
+     "area": "Plaça d'Espanya",
+     "via": "walk",
+     "hours": "Square, always open",
+     "note": "At the foot of the hill: the great fountain in the middle of the roundabout and the old Arenas bullring, now a shopping centre. Fiorito is 10 minutes' walk east."
     },
     {
      "id": "d1-8",
@@ -885,7 +955,7 @@
      "id": "d1-10"
     },
     {
-     "id": "d1-10",
+     "id": "d1-11",
      "name": "Casa Batlló (booked, Platinum, 16:30)",
      "time": "16:30",
      "type": "sight",
@@ -909,13 +979,13 @@
      "cost": 0,
      "note": "Cross to the far side of Passeig de Gràcia to see the façade lit up; in 2025 Casa Batlló ran a free 3-minute light show on it every half hour from 18:30. Then walk back slowly under the Christmas lights: the hotel is 7 minutes away.",
      "via": "walk",
-     "id": "d1-11",
+     "id": "d1-12",
      "lat": 41.3916,
      "lng": 2.1649,
      "hours": "Lights from about 17:30"
     },
     {
-     "id": "d1-12",
+     "id": "d1-13",
      "name": "Back at the hotel to freshen up",
      "time": "18:50",
      "type": "stay",
@@ -929,7 +999,7 @@
      "via": "walk"
     },
     {
-     "id": "d1-13",
+     "id": "d1-14",
      "name": "Christmas dinner at Gràcia Platets i Bistró (booked, 20:00)",
      "time": "20:00",
      "type": "food",
@@ -1024,7 +1094,7 @@
       }
      ],
      "choice": 0,
-     "id": "d1-14"
+     "id": "d1-15"
     }
    ],
    "cal": {
@@ -1200,10 +1270,10 @@
       }
      ],
      "choice": 0,
-     "id": "d1-6"
+     "id": "d2-4"
     },
     {
-     "id": "d2-4",
+     "id": "d2-5",
      "name": "Avinguda de Gaudí to Sant Pau",
      "time": "11:40",
      "type": "view",
@@ -1218,7 +1288,7 @@
      "note": "A gentle walk up the tree-lined avenue from the basilica to the Hospital de Sant Pau, Domènech i Montaner's Art Nouveau hospital of tiled domes, seen from the street. Then a taxi to lunch."
     },
     {
-     "id": "d2-5",
+     "id": "d2-6",
      "name": "Lunch at Mercè Tapas & Drinks (booked, 13:00)",
      "time": "13:00",
      "type": "food",
@@ -1230,7 +1300,7 @@
      "note": "Booked for 13:00. The address and the taxi times are still to add."
     },
     {
-     "id": "d2-6",
+     "id": "d2-7",
      "name": "Rest at the hotel",
      "time": "14:30",
      "type": "stay",
@@ -1244,7 +1314,7 @@
      "via": "taxi"
     },
     {
-     "id": "d2-7",
+     "id": "d2-8",
      "name": "Park Güell and the Casa del Guarda (booked, 16:00)",
      "time": "16:00",
      "type": "sight",
@@ -1260,7 +1330,7 @@
      "note": "Booked for 16:00, one named ticket each (one is a senior ticket, for over-65s), so bring passports. Ask the taxi for the main gate on Carrer d'Olot. The Casa del Guarda, the gatekeeper's lodge by the gate, is a small museum about the park. Then the dragon on the stairway, the hall of columns and the long tiled bench over the city. The park closes at 17:30, about sunset."
     },
     {
-     "id": "d2-8",
+     "id": "d2-9",
      "name": "Afternoon coffee and dinner: to plan",
      "time": "17:35",
      "type": "food",
